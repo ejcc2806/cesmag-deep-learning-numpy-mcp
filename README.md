@@ -4,7 +4,7 @@
 
 **Taller final de Deep Learning · Ingeniería de Sistemas · Octavo semestre**
 
-Edwin Jaiver Cortés Cerón
+Edwin Jaiver Cortés Cerón - Edison Esteban Caratar Poveda
 
 [Resultados](#resultados) · [Evidencias por punto](#evidencias-por-punto) · [Guía de reproducción](docs/reproduccion.md)
 

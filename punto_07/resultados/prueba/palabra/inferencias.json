@@ -1,0 +1,88 @@
+{
+  "estado": "inferido",
+  "pesos_cargados": "/home/edwin/evidencias/punto_07/resultados/prueba/palabra/modelo/pesos.npz",
+  "predicciones": [
+    {
+      "entrada": [
+        2,
+        21,
+        9
+      ],
+      "clase": "inicial_b",
+      "probabilidades": {
+        "inicial_b": 0.9966706844889703,
+        "inicial_m": 0.0015101353085656788,
+        "inicial_r": 0.0018191802024638763
+      }
+    },
+    {
+      "entrada": [
+        13,
+        5,
+        1,
+        9
+      ],
+      "clase": "inicial_m",
+      "probabilidades": {
+        "inicial_b": 0.0014778608085176997,
+        "inicial_m": 0.9958404213174105,
+        "inicial_r": 0.002681717874071579
+      }
+    },
+    {
+      "entrada": [
+        18,
+        21,
+        5,
+        0
+      ],
+      "clase": "inicial_r",
+      "probabilidades": {
+        "inicial_b": 0.003045945282567797,
+        "inicial_m": 0.0021630356353891382,
+        "inicial_r": 0.994791019082043
+      }
+    },
+    {
+      "entrada": [
+        2,
+        5,
+        15,
+        0
+      ],
+      "clase": "inicial_b",
+      "probabilidades": {
+        "inicial_b": 0.9957942171371214,
+        "inicial_m": 0.0021847692571397067,
+        "inicial_r": 0.002021013605738957
+      }
+    },
+    {
+      "entrada": [
+        13,
+        21,
+        1,
+        0
+      ],
+      "clase": "inicial_m",
+      "probabilidades": {
+        "inicial_b": 0.0021437310783160063,
+        "inicial_m": 0.9957528491883034,
+        "inicial_r": 0.002103419733380637
+      }
+    },
+    {
+      "entrada": [
+        18,
+        9,
+        21
+      ],
+      "clase": "inicial_r",
+      "probabilidades": {
+        "inicial_b": 0.0025016768223791066,
+        "inicial_m": 0.0013634751623865218,
+        "inicial_r": 0.9961348480152343
+      }
+    }
+  ]
+}

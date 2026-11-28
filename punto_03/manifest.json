@@ -1,0 +1,30 @@
+{
+  "docente_referencia": [
+    "Representación vectorial de palabras",
+    "Estructura y comportamiento de una red neuronal",
+    "Cómo aprende una red neuronal"
+  ],
+  "teacher": "GPT",
+  "forma_de_generacion": "Autoría de soluciones y pruebas por GPT con expansión reproducible de variantes",
+  "total": 96,
+  "conteos": {
+    "entrenamiento": {
+      "texto": 32,
+      "palabra": 32
+    },
+    "validacion": {
+      "texto": 8,
+      "palabra": 8
+    },
+    "evaluacion": {
+      "texto": 8,
+      "palabra": 8
+    }
+  },
+  "sha256": {
+    "train.jsonl": "bc948ca2e3dd1fd2cc33d5af64d19de0a41eba92903ae5131b5a09d7fd28be67",
+    "validation.jsonl": "cdefc08b930ab541186a5de0c5961a968dd2fc6c7bf5b3ca78de215a302d9089",
+    "evaluacion_prompts.jsonl": "920e3d09b2981a1b8d44d75258f2f599acab4acb85829a65e6e10d2408a75f2b",
+    "evaluacion_referencias.jsonl": "1f985901c977c6365a42c73d60a18169033128dc995607a14eae3c73bbcc1ddc"
+  }
+}

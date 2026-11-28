@@ -1,0 +1,69 @@
+Script started on 2026-11-28 16:15:38+00:00 [COMMAND="sh" TERM="linux" TTY="/dev/tty1" COLUMNS="160" LINES="50"]
+$ date -Is
+2026-11-28T16:15:38+00:00
+$ ollama ps
+]11;?\[6nNAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+$ ollama run --verbose deepseek-coder:1.3b-instruct-q4_K_M Write Python code using only NumPy to implement stable row-wise softmax and include a small two-row example that prints the result and the row sums. & sleep 2; echo MUESTRA-DURANTE; free -h; nproc; df -h; ps -u ollama -o pid,rss,args; ollama ps; jobs; wait
+[?2026h[?25l[1G⠙ [K[?25h[?2026l[?2026h[?25l[1G⠹ [K[?25h[?2026l[?2026h[?25l[1G⠹ [K[?25h[?2026l[?2026h[?25l[1G⠸ [K[?25h[?2026l[?2026h[?25l[1G⠴ [K[?25h[?2026l[?2026h[?25l[1G⠦ [K[?25h[?2026l[?2026h[?25l[1G⠧ [K[?25h[?2026l[?2026h[?25l[1G⠧ [K[?25h[?2026l[?2026h[?25l[1G⠏ [K[?25h[?2026l[?2026h[?25l[1G⠏ [K[?25h[?2026l[?2026h[?25l[1G⠋ [K[?25h[?2026l[?2026h[?25l[1G⠹ [K[?25h[?2026l[?2026h[?25l[1G⠹ [K[?25h[?2026l[?2026h[?25l[1G⠼ [K[?25h[?2026l[?2026h[?25l[1G⠼ [K[?25h[?2026l[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25hHere[?25l[?25h is[?25l[?25h a[?25l[?25h Python[?25l[?25h code[?25l[?25h using[?25l[?25h Num[?25l[?25hPy[?25l[?25h to[?25l[?25h implement[?25l[?25h stable[?25l[?25h row[?25l[?25h-[?25l[?25hwise[?25l[?25h soft[?25l[?25hmax[?25l[?25h and[?25l[?25h include[?25l[?25h a[?25l[?25h small[?25l[?25h two[?25l[?25h-[?25l[?25hrow[?25l[?25h example[?25l[?25h:[?25l[?25h
+[?25l[?25h
+MUESTRA-DURANTE
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.9Gi        77Mi       716Ki       2.0Gi       1.9Gi
+Swap:          3.8Gi       268Ki       3.8Gi
+3
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           390M  744K  390M   1% /run
+efivarfs        256K  5.0K  251K   2% /sys/firmware/efi/efivars
+/dev/sda2        58G   11G   45G  19% /
+tmpfs           2.0G     0  2.0G   0% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/sda1       1.1G  6.4M  1.1G   1% /boot/efi
+tmpfs           390M   12K  390M   1% /run/user/1000
+[?25l[?25h```    PID   RSS COMMAND
+   1597 40392 /usr/local/bin/ollama serve
+   1795 1684864 /usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-aa970367df1070b793ca8f7a63129407db5fe867cd80068c7725bc0
+]11;?\[6nNAME                                   ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+deepseek-coder:1.3b-instruct-q4_K_M    d84d8a173290    1.7 GB    100% CPU     4096       llamacpp    4 minutes from now    
+[1] + Running                    ollama run --verbose deepseek-coder:1.3b-instruct-q4_K_M Write Python code using only NumPy to implement stable row-wise softmax and include a small two-row example that prints the result and the row sums.
+[?25l[?25hpython[?25l[?25h
+[?25l[?25himport[?25l[?25h num[?25l[?25hpy[?25l[?25h as[?25l[?25h np[?25l[?25h
+[?25l[?25h
+[?25l[?25hdef[?25l[?25h stable[?25l[?25h_[?25l[?25hsoft[?25l[?25hmax[?25l[?25h([?25l[?25hx[?25l[?25h,[?25l[?25h axis[?25l[?25h=[?25l[?25h-[?25l[?25h1[?25l[?25h,[?25l[?25h temperature[?25l[?25h=[?25l[?25h1[?25l[?25h.[?25l[?25h0[?25l[?25h):[?25l[?25h
+[?25l[?25h   [?25l[?25h """[?25l[?25hComput[?25l[?25hes[?25l[?25h soft[?25l[?25hmax[?25l[?25h values[?25l[?25h for[?25l[?25h each[?25l[?25h score[?25l[?25h in[?25l[?25h a[?25l[?25h sequence[?25l[?25h"""[?25l[?25h
+[?25l[?25h   [?25l[?25h e[?25l[?25h_[?25l[?25hx[?25l[?25h =[?25l[?25h np[?25l[?25h.[?25l[?25hexp[?25l[?25h([?25l[?25hx[?25l[?25h /[?25l[?25h temperature[?25l[?25h)[?25l[?25h
+[?25l[?25h   [?25l[?25h return[?25l[?25h e[?25l[?25h_[?25l[?25hx[?25l[?25h /[?25l[?25h e[?25l[?25h_[?25l[?25hx[?25l[?25h.[?25l[?25hsum[?25l[?25h([?25l[?25haxis[?25l[?25h=[?25l[?25haxis[?25l[?25h,[?25l[?25h keep[?25l[?25hdim[?25l[?25hs[?25l[?25h=[?25l[?25hTrue[?25l[?25h)[?25l[?25h
+[?25l[?25h
+[?25l[?25h#[?25l[?25h Small[?25l[?25h two[?25l[?25h-[?25l[?25hrow[?25l[?25h example[?25l[?25h
+[?25l[?25hx[?25l[?25h =[?25l[?25h np[?25l[?25h.[?25l[?25harray[?25l[?25h([[?25l[?25h[[?25l[?25h1[?25l[?25h.[?25l[?25h0[?25l[?25h,[?25l[?25h [?25l[?25h2[?25l[?25h.[?25l[?25h0[?25l[?25h],[?25l[?25h [[?25l[?25h3[?25l[?25h.[?25l[?25h0[?25l[?25h,[?25l[?25h [?25l[?25h4[?25l[?25h.[?25l[?25h0[?25l[?25h][?25l[?25h])[?25l[?25h
+[?25l[?25hprint[?25l[?25h("[?25l[?25hOriginal[?25l[?25h Array[?25l[?25h:[?25l[?25h \[?25l[?25hn[?25l[?25h",[?25l[?25h x[?25l[?25h)[?25l[?25h
+[?25l[?25h
+[?25l[?25hsoft[?25l[?25hmax[?25l[?25h =[?25l[?25h stable[?25l[?25h_[?25l[?25hsoft[?25l[?25hmax[?25l[?25h([?25l[?25hx[?25l[?25h,[?25l[?25h temperature[?25l[?25h=[?25l[?25h5[?25l[?25h.[?25l[?25h0[?25l[?25h)[?25l[?25h
+[?25l[?25hprint[?25l[?25h("[?25l[?25hSoft[?25l[?25hmax[?25l[?25h Matrix[?25l[?25h:[?25l[?25h \[?25l[?25hn[?25l[?25h",[?25l[?25h soft[?25l[?25hmax[?25l[?25h)[?25l[?25h
+[?25l[?25h
+[?25l[?25hprint[?25l[?25h("[?25l[?25hRow[?25l[?25h Sum[?25l[?25h:[?25l[?25h \[?25l[?25hn[?25l[?25h",[?25l[?25h soft[?25l[?25hmax[?25l[?25h.[?25l[?25hsum[?25l[?25h([?25l[?25haxis[?25l[?25h=[?25l[?25h1[?25l[?25h))[?25l[?25h
+[?25l[?25h```[?25l[?25h
+[?25l[?25h
+[?25l[?25hThis[?25l[?25h code[?25l[?25h first[?25l[?25h defines[?25l[?25h a[?25l[?25h function[?25l[?25h `[?25l[?25hstable[?25l[?25h_[?25l[?25hsoft[?25l[?25hmax[?25l[?25h`[?25l[?25h that[?25l[?25h comput[?25l[?25hes[?25l[?25h soft[?25l[?25hmax[?25l[?25h values[?25l[?25h for[?25l[?25h each[?25l[?25h score[?25l[?25h in[?25l[?25h a[?25l[?25h sequence[?25l[?25h.[?25l[?25h This[?25l[?25h is[?25l[?25h done[?25l[?25h by[?25l[?25h first[?25l[?25h div[?25l[?25hiding[?25l[?25h the[?25l[?25h scores[?25l[?25h by[?25l[?25h[2D[K
+by a[?25l[?25h temperature[?25l[?25h ([?25l[?25hdefault[?25l[?25h is[?25l[?25h [?25l[?25h1[?25l[?25h.[?25l[?25h0[?25l[?25h),[?25l[?25h then[?25l[?25h taking[?25l[?25h the[?25l[?25h exponential[?25l[?25h of[?25l[?25h the[?25l[?25h resulting[?25l[?25h values[?25l[?25h,[?25l[?25h and[?25l[?25h finally[?25l[?25h div[?25l[?25hiding[?25l[?25h each[?25l[?25h result[?25l[?25h by[?25l[?25h the[?25l[?25h sum[?25l[?25h of[?25l[?25h the[?25l[?25h ex[?25l[?25hpon[?25l[?25hentials[?25l[?25h to[?25l[?25h [K
+normal[?25l[?25hize[?25l[?25h them[?25l[?25h to[?25l[?25h probabilities[?25l[?25h.[?25l[?25h
+[?25l[?25h
+[?25l[?25hThe[?25l[?25h function[?25l[?25h `[?25l[?25hstable[?25l[?25h_[?25l[?25hsoft[?25l[?25hmax[?25l[?25h`[?25l[?25h uses[?25l[?25h Num[?25l[?25hPy[?25l[?25h'[?25l[?25hs[?25l[?25h `[?25l[?25hsum[?25l[?25h`[?25l[?25h function[?25l[?25h with[?25l[?25h `[?25l[?25haxis[?25l[?25h=[?25l[?25h1[?25l[?25h`[?25l[?25h to[?25l[?25h compute[?25l[?25h the[?25l[?25h row[?25l[?25h sums[?25l[?25h.[?25l[?25h
+[?25l[?25h
+[?25l[?25hThe[?25l[?25h small[?25l[?25h two[?25l[?25h-[?25l[?25hrow[?25l[?25h example[?25l[?25h then[?25l[?25h uses[?25l[?25h the[?25l[?25h `[?25l[?25hstable[?25l[?25h_[?25l[?25hsoft[?25l[?25hmax[?25l[?25h`[?25l[?25h function[?25l[?25h to[?25l[?25h compute[?25l[?25h the[?25l[?25h soft[?25l[?25hmax[?25l[?25h matrix[?25l[?25h for[?25l[?25h a[?25l[?25h given[?25l[?25h array[?25l[?25h and[?25l[?25h prints[?25l[?25h the[?25l[?25h result[?25l[?25h and[?25l[?25h the[?25l[?25h row[?25l[?25h sums[?25l[?25h.[?25l[?25h
+[?25l[?25h
+
+total duration:       8.35620573s
+load duration:        1.016371521s
+prompt eval count:    101 token(s)
+prompt eval duration: 525.798ms
+prompt eval rate:     192.09 tokens/s
+eval count:           354 token(s)
+eval duration:        6.811641s
+eval rate:            51.97 tokens/s
+[?25l[?25h[1] + Done                       ollama run --verbose deepseek-coder:1.3b-instruct-q4_K_M Write Python code using only NumPy to implement stable row-wise softmax and include a small two-row example that prints the result and the row sums.
+$ ollama stop deepseek-coder:1.3b-instruct-q4_K_M
+]11;?\[6n[?2026h[?25l[1G[K[?25h[?2026l[?25l[2K[1G[?25h$ ollama ps
+]11;?\[6nNAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+$ exit
+
+Script done on 2026-11-28 16:16:55+00:00 [COMMAND_EXIT_CODE="0"]

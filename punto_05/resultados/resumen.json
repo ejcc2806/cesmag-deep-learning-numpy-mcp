@@ -1,0 +1,356 @@
+{
+  "intentos_procesados": 80,
+  "intentos_planificados": 80,
+  "modelos": {
+    "qwen_base": {
+      "modelo": "qwen2.5-coder:1.5b-instruct-q4_K_M",
+      "global": {
+        "intentos": 20,
+        "aciertos": 0,
+        "prompts_completos": 4,
+        "pass@1": 0.0,
+        "pass@2": 0.0,
+        "pass@3": 0.0
+      },
+      "texto": {
+        "intentos": 10,
+        "aciertos": 0,
+        "prompts_completos": 2,
+        "pass@1": 0.0,
+        "pass@2": 0.0,
+        "pass@3": 0.0
+      },
+      "palabra": {
+        "intentos": 10,
+        "aciertos": 0,
+        "prompts_completos": 2,
+        "pass@1": 0.0,
+        "pass@2": 0.0,
+        "pass@3": 0.0
+      }
+    },
+    "qwen_ajustado": {
+      "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+      "global": {
+        "intentos": 20,
+        "aciertos": 0,
+        "prompts_completos": 4,
+        "pass@1": 0.0,
+        "pass@2": 0.0,
+        "pass@3": 0.0
+      },
+      "texto": {
+        "intentos": 10,
+        "aciertos": 0,
+        "prompts_completos": 2,
+        "pass@1": 0.0,
+        "pass@2": 0.0,
+        "pass@3": 0.0
+      },
+      "palabra": {
+        "intentos": 10,
+        "aciertos": 0,
+        "prompts_completos": 2,
+        "pass@1": 0.0,
+        "pass@2": 0.0,
+        "pass@3": 0.0
+      }
+    },
+    "deepseek_base": {
+      "modelo": "deepseek-coder:1.3b-instruct-q4_K_M",
+      "global": {
+        "intentos": 20,
+        "aciertos": 0,
+        "prompts_completos": 4,
+        "pass@1": 0.0,
+        "pass@2": 0.0,
+        "pass@3": 0.0
+      },
+      "texto": {
+        "intentos": 10,
+        "aciertos": 0,
+        "prompts_completos": 2,
+        "pass@1": 0.0,
+        "pass@2": 0.0,
+        "pass@3": 0.0
+      },
+      "palabra": {
+        "intentos": 10,
+        "aciertos": 0,
+        "prompts_completos": 2,
+        "pass@1": 0.0,
+        "pass@2": 0.0,
+        "pass@3": 0.0
+      }
+    },
+    "deepseek_ajustado": {
+      "modelo": "Tune_deepseek-coder-1.3b:latest",
+      "global": {
+        "intentos": 20,
+        "aciertos": 0,
+        "prompts_completos": 4,
+        "pass@1": 0.0,
+        "pass@2": 0.0,
+        "pass@3": 0.0
+      },
+      "texto": {
+        "intentos": 10,
+        "aciertos": 0,
+        "prompts_completos": 2,
+        "pass@1": 0.0,
+        "pass@2": 0.0,
+        "pass@3": 0.0
+      },
+      "palabra": {
+        "intentos": 10,
+        "aciertos": 0,
+        "prompts_completos": 2,
+        "pass@1": 0.0,
+        "pass@2": 0.0,
+        "pass@3": 0.0
+      }
+    }
+  },
+  "cambio_puntos_porcentuales": {
+    "qwen": {
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    "deepseek": {
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    }
+  },
+  "por_prompt": [
+    {
+      "modelo_id": "qwen_base",
+      "id": "texto_audiovisual_01",
+      "dominio": "texto",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "importaciones": 5
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    {
+      "modelo_id": "qwen_base",
+      "id": "texto_cartografia_04",
+      "dominio": "texto",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "importaciones": 5
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    {
+      "modelo_id": "qwen_base",
+      "id": "palabra_lexico_parcial_03",
+      "dominio": "palabra",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "importaciones": 3,
+        "carga": 1,
+        "sintaxis": 1
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    {
+      "modelo_id": "qwen_base",
+      "id": "palabra_sellos_02",
+      "dominio": "palabra",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "importaciones": 3,
+        "sintaxis": 1,
+        "carga": 1
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    {
+      "modelo_id": "qwen_ajustado",
+      "id": "texto_audiovisual_01",
+      "dominio": "texto",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "dimensiones": 4,
+        "sintaxis": 1
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    {
+      "modelo_id": "qwen_ajustado",
+      "id": "texto_cartografia_04",
+      "dominio": "texto",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "sintaxis": 5
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    {
+      "modelo_id": "qwen_ajustado",
+      "id": "palabra_lexico_parcial_03",
+      "dominio": "palabra",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "dimensiones": 1,
+        "sintaxis": 3,
+        "carga": 1
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    {
+      "modelo_id": "qwen_ajustado",
+      "id": "palabra_sellos_02",
+      "dominio": "palabra",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "entrenamiento": 2,
+        "sintaxis": 2,
+        "carga": 1
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    {
+      "modelo_id": "deepseek_base",
+      "id": "texto_audiovisual_01",
+      "dominio": "texto",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "importaciones": 5
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    {
+      "modelo_id": "deepseek_base",
+      "id": "texto_cartografia_04",
+      "dominio": "texto",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "importaciones": 5
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    {
+      "modelo_id": "deepseek_base",
+      "id": "palabra_lexico_parcial_03",
+      "dominio": "palabra",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "sintaxis": 3,
+        "importaciones": 2
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    {
+      "modelo_id": "deepseek_base",
+      "id": "palabra_sellos_02",
+      "dominio": "palabra",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "importaciones": 5
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    {
+      "modelo_id": "deepseek_ajustado",
+      "id": "texto_audiovisual_01",
+      "dominio": "texto",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "dimensiones": 1,
+        "sintaxis": 2,
+        "interfaz": 1,
+        "carga": 1
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    {
+      "modelo_id": "deepseek_ajustado",
+      "id": "texto_cartografia_04",
+      "dominio": "texto",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "importaciones": 2,
+        "sintaxis": 1,
+        "interfaz": 1,
+        "dimensiones": 1
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    {
+      "modelo_id": "deepseek_ajustado",
+      "id": "palabra_lexico_parcial_03",
+      "dominio": "palabra",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "interfaz": 3,
+        "sintaxis": 1,
+        "dimensiones": 1
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    },
+    {
+      "modelo_id": "deepseek_ajustado",
+      "id": "palabra_sellos_02",
+      "dominio": "palabra",
+      "aciertos": 0,
+      "intentos": 5,
+      "fallos": {
+        "dimensiones": 3,
+        "sintaxis": 1,
+        "interfaz": 1
+      },
+      "pass@1": 0.0,
+      "pass@2": 0.0,
+      "pass@3": 0.0
+    }
+  ]
+}

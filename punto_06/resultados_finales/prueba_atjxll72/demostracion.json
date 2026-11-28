@@ -1,0 +1,483 @@
+{
+  "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+  "casos": {
+    "texto": {
+      "primera": {
+        "ruta": "cache_miss",
+        "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+        "firma": "ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+        "arquitectura": {
+          "activacion": "relu",
+          "neuronas": 16,
+          "pasos": 300,
+          "representacion": "tfidf",
+          "tasa": 0.25
+        },
+        "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+        "ollama_invocado": true,
+        "sintesis_ejecutada": true,
+        "entrenado": true,
+        "segundos": {
+          "ollama": 2.938214,
+          "sintesis": 0.000634,
+          "entrenamiento": 0.007244,
+          "inferencia": 0.000111,
+          "total": 2.948395
+        },
+        "perdida_inicial": 1.1027709201426072,
+        "perdida_final": 0.005267390340463314,
+        "predicciones": [
+          {
+            "entrada": "algoritmo programa nuevo",
+            "clase": "tecnologia",
+            "probabilidades": {
+              "cocina": 0.009318720861562197,
+              "deporte": 0.011084762348788392,
+              "tecnologia": 0.9795965167896493
+            }
+          },
+          {
+            "entrada": "estadio pelota grande",
+            "clase": "deporte",
+            "probabilidades": {
+              "cocina": 0.013431336593419843,
+              "deporte": 0.9783295150594162,
+              "tecnologia": 0.008239148347163912
+            }
+          },
+          {
+            "entrada": "receta harina lista",
+            "clase": "cocina",
+            "probabilidades": {
+              "cocina": 0.9911252306465913,
+              "deporte": 0.0050925611177750005,
+              "tecnologia": 0.0037822082356334984
+            }
+          },
+          {
+            "entrada": "codigo servidor seguro",
+            "clase": "tecnologia",
+            "probabilidades": {
+              "cocina": 0.00496377809307218,
+              "deporte": 0.002910545869480729,
+              "tecnologia": 0.9921256760374471
+            }
+          },
+          {
+            "entrada": "equipo partido local",
+            "clase": "deporte",
+            "probabilidades": {
+              "cocina": 0.0089993729844346,
+              "deporte": 0.985414304630802,
+              "tecnologia": 0.005586322384763151
+            }
+          },
+          {
+            "entrada": "horno masa caliente",
+            "clase": "cocina",
+            "probabilidades": {
+              "cocina": 0.982601279322443,
+              "deporte": 0.00821398106945177,
+              "tecnologia": 0.009184739608105359
+            }
+          }
+        ]
+      },
+      "segunda": {
+        "ruta": "cache_hit",
+        "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+        "firma": "ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+        "arquitectura": {
+          "activacion": "relu",
+          "neuronas": 16,
+          "pasos": 300,
+          "representacion": "tfidf",
+          "tasa": 0.25
+        },
+        "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+        "ollama_invocado": false,
+        "sintesis_ejecutada": false,
+        "entrenado": false,
+        "segundos": {
+          "ollama": 0.0,
+          "sintesis": 0.0,
+          "entrenamiento": 0.0,
+          "inferencia": 0.000123,
+          "total": 0.001259
+        },
+        "perdida_inicial": 1.1027709201426072,
+        "perdida_final": 0.005267390340463314,
+        "predicciones": [
+          {
+            "entrada": "algoritmo programa nuevo",
+            "clase": "tecnologia",
+            "probabilidades": {
+              "cocina": 0.009318720861562197,
+              "deporte": 0.011084762348788392,
+              "tecnologia": 0.9795965167896493
+            }
+          },
+          {
+            "entrada": "estadio pelota grande",
+            "clase": "deporte",
+            "probabilidades": {
+              "cocina": 0.013431336593419843,
+              "deporte": 0.9783295150594162,
+              "tecnologia": 0.008239148347163912
+            }
+          },
+          {
+            "entrada": "receta harina lista",
+            "clase": "cocina",
+            "probabilidades": {
+              "cocina": 0.9911252306465913,
+              "deporte": 0.0050925611177750005,
+              "tecnologia": 0.0037822082356334984
+            }
+          },
+          {
+            "entrada": "codigo servidor seguro",
+            "clase": "tecnologia",
+            "probabilidades": {
+              "cocina": 0.00496377809307218,
+              "deporte": 0.002910545869480729,
+              "tecnologia": 0.9921256760374471
+            }
+          },
+          {
+            "entrada": "equipo partido local",
+            "clase": "deporte",
+            "probabilidades": {
+              "cocina": 0.0089993729844346,
+              "deporte": 0.985414304630802,
+              "tecnologia": 0.005586322384763151
+            }
+          },
+          {
+            "entrada": "horno masa caliente",
+            "clase": "cocina",
+            "probabilidades": {
+              "cocina": 0.982601279322443,
+              "deporte": 0.00821398106945177,
+              "tecnologia": 0.009184739608105359
+            }
+          }
+        ]
+      },
+      "otra_consulta": {
+        "ruta": "cache_hit",
+        "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+        "firma": "ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+        "arquitectura": {
+          "activacion": "relu",
+          "neuronas": 16,
+          "pasos": 300,
+          "representacion": "tfidf",
+          "tasa": 0.25
+        },
+        "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+        "ollama_invocado": false,
+        "sintesis_ejecutada": false,
+        "entrenado": false,
+        "segundos": {
+          "ollama": 0.0,
+          "sintesis": 0.0,
+          "entrenamiento": 0.0,
+          "inferencia": 6.4e-05,
+          "total": 0.001141
+        },
+        "perdida_inicial": 1.1027709201426072,
+        "perdida_final": 0.005267390340463314,
+        "predicciones": [
+          {
+            "entrada": "algoritmo programa nuevo",
+            "clase": "tecnologia",
+            "probabilidades": {
+              "cocina": 0.009318720861562197,
+              "deporte": 0.011084762348788392,
+              "tecnologia": 0.9795965167896493
+            }
+          }
+        ]
+      },
+      "esperadas": [
+        "tecnologia",
+        "deporte",
+        "cocina",
+        "tecnologia",
+        "deporte",
+        "cocina"
+      ],
+      "correctas": 6
+    },
+    "palabra": {
+      "primera": {
+        "ruta": "cache_miss",
+        "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+        "firma": "5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+        "arquitectura": {
+          "activacion": "tanh",
+          "neuronas": 16,
+          "pasos": 300,
+          "representacion": "posicional",
+          "tasa": 0.25
+        },
+        "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+        "ollama_invocado": true,
+        "sintesis_ejecutada": true,
+        "entrenado": true,
+        "segundos": {
+          "ollama": 3.043695,
+          "sintesis": 0.000602,
+          "entrenamiento": 0.01159,
+          "inferencia": 9.3e-05,
+          "total": 3.057451
+        },
+        "perdida_inicial": 1.0858052167637364,
+        "perdida_final": 0.004515610584382,
+        "predicciones": [
+          {
+            "entrada": [
+              2,
+              21,
+              9
+            ],
+            "clase": "inicial_b",
+            "probabilidades": {
+              "inicial_b": 0.9910223212734236,
+              "inicial_m": 0.005503562221399429,
+              "inicial_r": 0.0034741165051769833
+            }
+          },
+          {
+            "entrada": [
+              13,
+              5,
+              1,
+              9
+            ],
+            "clase": "inicial_m",
+            "probabilidades": {
+              "inicial_b": 0.0017201845186227297,
+              "inicial_m": 0.9938609360918785,
+              "inicial_r": 0.004418879389498615
+            }
+          },
+          {
+            "entrada": [
+              18,
+              21,
+              5,
+              0
+            ],
+            "clase": "inicial_r",
+            "probabilidades": {
+              "inicial_b": 0.002424032862712804,
+              "inicial_m": 0.003136938352506708,
+              "inicial_r": 0.9944390287847805
+            }
+          },
+          {
+            "entrada": [
+              2,
+              5,
+              15,
+              0
+            ],
+            "clase": "inicial_b",
+            "probabilidades": {
+              "inicial_b": 0.993991932120865,
+              "inicial_m": 0.002302196258759448,
+              "inicial_r": 0.0037058716203755937
+            }
+          },
+          {
+            "entrada": [
+              13,
+              21,
+              1,
+              0
+            ],
+            "clase": "inicial_m",
+            "probabilidades": {
+              "inicial_b": 0.0011750101602074762,
+              "inicial_m": 0.9964498144141599,
+              "inicial_r": 0.0023751754256325737
+            }
+          },
+          {
+            "entrada": [
+              18,
+              9,
+              21
+            ],
+            "clase": "inicial_r",
+            "probabilidades": {
+              "inicial_b": 0.0026409511383173488,
+              "inicial_m": 0.002116350105085815,
+              "inicial_r": 0.995242698756597
+            }
+          }
+        ]
+      },
+      "segunda": {
+        "ruta": "cache_hit",
+        "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+        "firma": "5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+        "arquitectura": {
+          "activacion": "tanh",
+          "neuronas": 16,
+          "pasos": 300,
+          "representacion": "posicional",
+          "tasa": 0.25
+        },
+        "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+        "ollama_invocado": false,
+        "sintesis_ejecutada": false,
+        "entrenado": false,
+        "segundos": {
+          "ollama": 0.0,
+          "sintesis": 0.0,
+          "entrenamiento": 0.0,
+          "inferencia": 9.8e-05,
+          "total": 0.001311
+        },
+        "perdida_inicial": 1.0858052167637364,
+        "perdida_final": 0.004515610584382,
+        "predicciones": [
+          {
+            "entrada": [
+              2,
+              21,
+              9
+            ],
+            "clase": "inicial_b",
+            "probabilidades": {
+              "inicial_b": 0.9910223212734236,
+              "inicial_m": 0.005503562221399429,
+              "inicial_r": 0.0034741165051769833
+            }
+          },
+          {
+            "entrada": [
+              13,
+              5,
+              1,
+              9
+            ],
+            "clase": "inicial_m",
+            "probabilidades": {
+              "inicial_b": 0.0017201845186227297,
+              "inicial_m": 0.9938609360918785,
+              "inicial_r": 0.004418879389498615
+            }
+          },
+          {
+            "entrada": [
+              18,
+              21,
+              5,
+              0
+            ],
+            "clase": "inicial_r",
+            "probabilidades": {
+              "inicial_b": 0.002424032862712804,
+              "inicial_m": 0.003136938352506708,
+              "inicial_r": 0.9944390287847805
+            }
+          },
+          {
+            "entrada": [
+              2,
+              5,
+              15,
+              0
+            ],
+            "clase": "inicial_b",
+            "probabilidades": {
+              "inicial_b": 0.993991932120865,
+              "inicial_m": 0.002302196258759448,
+              "inicial_r": 0.0037058716203755937
+            }
+          },
+          {
+            "entrada": [
+              13,
+              21,
+              1,
+              0
+            ],
+            "clase": "inicial_m",
+            "probabilidades": {
+              "inicial_b": 0.0011750101602074762,
+              "inicial_m": 0.9964498144141599,
+              "inicial_r": 0.0023751754256325737
+            }
+          },
+          {
+            "entrada": [
+              18,
+              9,
+              21
+            ],
+            "clase": "inicial_r",
+            "probabilidades": {
+              "inicial_b": 0.0026409511383173488,
+              "inicial_m": 0.002116350105085815,
+              "inicial_r": 0.995242698756597
+            }
+          }
+        ]
+      },
+      "otra_consulta": {
+        "ruta": "cache_hit",
+        "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+        "firma": "5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+        "arquitectura": {
+          "activacion": "tanh",
+          "neuronas": 16,
+          "pasos": 300,
+          "representacion": "posicional",
+          "tasa": 0.25
+        },
+        "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+        "ollama_invocado": false,
+        "sintesis_ejecutada": false,
+        "entrenado": false,
+        "segundos": {
+          "ollama": 0.0,
+          "sintesis": 0.0,
+          "entrenamiento": 0.0,
+          "inferencia": 5.6e-05,
+          "total": 0.001245
+        },
+        "perdida_inicial": 1.0858052167637364,
+        "perdida_final": 0.004515610584382,
+        "predicciones": [
+          {
+            "entrada": [
+              2,
+              21,
+              9
+            ],
+            "clase": "inicial_b",
+            "probabilidades": {
+              "inicial_b": 0.9910223212734236,
+              "inicial_m": 0.005503562221399429,
+              "inicial_r": 0.0034741165051769833
+            }
+          }
+        ]
+      },
+      "esperadas": [
+        "inicial_b",
+        "inicial_m",
+        "inicial_r",
+        "inicial_b",
+        "inicial_m",
+        "inicial_r"
+      ],
+      "correctas": 6
+    }
+  }
+}

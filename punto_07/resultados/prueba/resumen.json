@@ -1,0 +1,58 @@
+{
+  "protocolo": "2025-11-25",
+  "transporte": "stdio",
+  "modelo": "GPT-6 (Codex)",
+  "sha256_traza": "75601f9506f188e7babfc825f868b503d19342bd188ef7c2a0c9e44bb1286362",
+  "casos": {
+    "texto": {
+      "aciertos": 6,
+      "total": 6,
+      "accuracy": 1.0,
+      "segundos_herramientas": 0.120218,
+      "predicciones": [
+        "tecnologia",
+        "deporte",
+        "cocina",
+        "tecnologia",
+        "deporte",
+        "cocina"
+      ],
+      "entrenamiento": {
+        "perdida_inicial": 1.1429024484629686,
+        "perdida_final": 0.004723204256387262,
+        "segundos_entrenamiento": 0.006927,
+        "accuracy_entrenamiento": 1.0,
+        "sha256_pesos": "b448895b121f4405fb551c6471b9bec6d6cc80780cca310729dbe6fa908d85b6",
+        "estado": "serializado",
+        "artefacto": "/home/edwin/evidencias/punto_07/resultados/prueba/texto/modelo/pesos.npz",
+        "caso": "texto",
+        "segundos_herramienta": 0.06394
+      }
+    },
+    "palabra": {
+      "aciertos": 6,
+      "total": 6,
+      "accuracy": 1.0,
+      "segundos_herramientas": 0.118601,
+      "predicciones": [
+        "inicial_b",
+        "inicial_m",
+        "inicial_r",
+        "inicial_b",
+        "inicial_m",
+        "inicial_r"
+      ],
+      "entrenamiento": {
+        "perdida_inicial": 1.1047278312623023,
+        "perdida_final": 0.0037624563615600575,
+        "segundos_entrenamiento": 0.011855,
+        "accuracy_entrenamiento": 1.0,
+        "sha256_pesos": "2f61bdd3158fffdaafda8e46f5b843b289e91c4ac90b3db1dd3cf86da2800ad8",
+        "estado": "serializado",
+        "artefacto": "/home/edwin/evidencias/punto_07/resultados/prueba/palabra/modelo/pesos.npz",
+        "caso": "palabra",
+        "segundos_herramienta": 0.064678
+      }
+    }
+  }
+}

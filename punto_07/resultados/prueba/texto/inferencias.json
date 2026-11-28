@@ -1,0 +1,60 @@
+{
+  "estado": "inferido",
+  "pesos_cargados": "/home/edwin/evidencias/punto_07/resultados/prueba/texto/modelo/pesos.npz",
+  "predicciones": [
+    {
+      "entrada": "algoritmo programa nuevo",
+      "clase": "tecnologia",
+      "probabilidades": {
+        "cocina": 0.008234027804434187,
+        "deporte": 0.03339272743727702,
+        "tecnologia": 0.9583732447582889
+      }
+    },
+    {
+      "entrada": "estadio pelota grande",
+      "clase": "deporte",
+      "probabilidades": {
+        "cocina": 0.015285557164952474,
+        "deporte": 0.9757970167016767,
+        "tecnologia": 0.00891742613337067
+      }
+    },
+    {
+      "entrada": "receta harina lista",
+      "clase": "cocina",
+      "probabilidades": {
+        "cocina": 0.9855883554158985,
+        "deporte": 0.007775248690033603,
+        "tecnologia": 0.006636395894067966
+      }
+    },
+    {
+      "entrada": "codigo servidor seguro",
+      "clase": "tecnologia",
+      "probabilidades": {
+        "cocina": 0.004088523816615974,
+        "deporte": 0.001361965229185248,
+        "tecnologia": 0.9945495109541989
+      }
+    },
+    {
+      "entrada": "equipo partido local",
+      "clase": "deporte",
+      "probabilidades": {
+        "cocina": 0.0070257136569774874,
+        "deporte": 0.9891681905680331,
+        "tecnologia": 0.00380609577498939
+      }
+    },
+    {
+      "entrada": "horno masa caliente",
+      "clase": "cocina",
+      "probabilidades": {
+        "cocina": 0.9922840728087565,
+        "deporte": 0.0022468844304927094,
+        "tecnologia": 0.005469042760750734
+      }
+    }
+  ]
+}

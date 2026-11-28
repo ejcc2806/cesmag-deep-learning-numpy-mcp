@@ -1,0 +1,8 @@
+{
+  "archivo": "Tune_qwen2.5-coder-1.5b-Q4_K_M.gguf",
+  "sha256": "864b4e921dd90dc3f860eafd7620748345ebd3e85983a18f8b29f363ea0850fe",
+  "bytes": 986048160,
+  "cuantizacion": "Q4_K_M",
+  "llama_cpp_revision": "115deee8ecfbbacb1ab8a6137b62aac1f2f0724d",
+  "segundos_exportacion": 394.058
+}

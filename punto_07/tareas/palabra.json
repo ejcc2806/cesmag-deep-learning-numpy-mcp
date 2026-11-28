@@ -1,0 +1,159 @@
+{
+  "tarea": "Clasifica palabras representadas por IDs de letras según su inicial b, m o r. Usa codificación posicional y una capa oculta tanh. El cero es relleno.",
+  "arquitectura": {
+    "representacion": "posicional",
+    "activacion": "tanh"
+  },
+  "entrenamiento": [
+    {
+      "entrada": [
+        2,
+        1,
+        5,
+        9,
+        0
+      ],
+      "clase": "inicial_b"
+    },
+    {
+      "entrada": [
+        2,
+        15,
+        1,
+        21
+      ],
+      "clase": "inicial_b"
+    },
+    {
+      "entrada": [
+        2,
+        5,
+        21,
+        15,
+        0
+      ],
+      "clase": "inicial_b"
+    },
+    {
+      "entrada": [
+        2,
+        9,
+        15,
+        1
+      ],
+      "clase": "inicial_b"
+    },
+    {
+      "entrada": [
+        13,
+        1,
+        5,
+        9,
+        0
+      ],
+      "clase": "inicial_m"
+    },
+    {
+      "entrada": [
+        13,
+        15,
+        1,
+        21
+      ],
+      "clase": "inicial_m"
+    },
+    {
+      "entrada": [
+        13,
+        5,
+        21,
+        15,
+        0
+      ],
+      "clase": "inicial_m"
+    },
+    {
+      "entrada": [
+        13,
+        9,
+        15,
+        1
+      ],
+      "clase": "inicial_m"
+    },
+    {
+      "entrada": [
+        18,
+        1,
+        5,
+        9,
+        0
+      ],
+      "clase": "inicial_r"
+    },
+    {
+      "entrada": [
+        18,
+        15,
+        1,
+        21
+      ],
+      "clase": "inicial_r"
+    },
+    {
+      "entrada": [
+        18,
+        5,
+        21,
+        15,
+        0
+      ],
+      "clase": "inicial_r"
+    },
+    {
+      "entrada": [
+        18,
+        9,
+        15,
+        1
+      ],
+      "clase": "inicial_r"
+    }
+  ],
+  "consultas": [
+    [
+      2,
+      21,
+      9
+    ],
+    [
+      13,
+      5,
+      1,
+      9
+    ],
+    [
+      18,
+      21,
+      5,
+      0
+    ],
+    [
+      2,
+      5,
+      15,
+      0
+    ],
+    [
+      13,
+      21,
+      1,
+      0
+    ],
+    [
+      18,
+      9,
+      21
+    ]
+  ]
+}

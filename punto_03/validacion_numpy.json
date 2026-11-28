@@ -1,0 +1,970 @@
+{
+  "python": "3.12.3",
+  "arquitectura": "aarch64",
+  "numpy": "1.26.4",
+  "aprobados": 96,
+  "fallidos": 0,
+  "pruebas": [
+    {
+      "id": "texto_biblioteca_01",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.2084218212895101,
+      "perdida_final": 0.015834272806295027,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_biblioteca_02",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 0.6912523541097148,
+      "perdida_final": 0.001240093016107015,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "texto_biblioteca_03",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.1090283006557917,
+      "perdida_final": 0.006070849134165704,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_biblioteca_04",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.0924350654604182,
+      "perdida_final": 0.00624177575650665,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_cultivos_01",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.0565020355251578,
+      "perdida_final": 0.01574968322080013,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_cultivos_02",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 0.6899415691652937,
+      "perdida_final": 0.0012389038940669066,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "texto_cultivos_03",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.1070976082022663,
+      "perdida_final": 0.005847309452536003,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_cultivos_04",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.1051170413382714,
+      "perdida_final": 0.006141271296509529,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_musica_01",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.1491028845822724,
+      "perdida_final": 0.01581069615648159,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_musica_02",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 0.7021910578564788,
+      "perdida_final": 0.0012261657339087855,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "texto_musica_03",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.1006241976264448,
+      "perdida_final": 0.00566940166026411,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_musica_04",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.0866316039765755,
+      "perdida_final": 0.006362833812053004,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_transporte_01",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.1760981017047514,
+      "perdida_final": 0.01580077467374995,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_transporte_02",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 0.7163402874413326,
+      "perdida_final": 0.0013188768193108898,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "texto_transporte_03",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.1052960093456532,
+      "perdida_final": 0.005753273655401448,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_transporte_04",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.1002218871983271,
+      "perdida_final": 0.006638525267345177,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_museo_01",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.101718435309193,
+      "perdida_final": 0.015776918586684383,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_museo_02",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 0.69981152255904,
+      "perdida_final": 0.0011897458996834769,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "texto_museo_03",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.0796658411138,
+      "perdida_final": 0.0062522636413295755,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_museo_04",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.1016607343709661,
+      "perdida_final": 0.006414602377901214,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_panaderia_01",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.132183615585375,
+      "perdida_final": 0.015798113411164157,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_panaderia_02",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 0.6908122782113418,
+      "perdida_final": 0.0013238356185431004,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "texto_panaderia_03",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.1100265935057003,
+      "perdida_final": 0.005710739223017989,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_panaderia_04",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.10967753186273,
+      "perdida_final": 0.0065587923504613795,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_deportes_01",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.0771522676035106,
+      "perdida_final": 0.015769411084603613,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_deportes_02",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 0.6874510308244851,
+      "perdida_final": 0.0012633693904304322,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "texto_deportes_03",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.0957631757960273,
+      "perdida_final": 0.0058392424848266716,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_deportes_04",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.1024605117670598,
+      "perdida_final": 0.006542435008506186,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_universidad_01",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.0687866730358282,
+      "perdida_final": 0.015761143721517008,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_universidad_02",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 0.6894644698139497,
+      "perdida_final": 0.001217148683540406,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "texto_universidad_03",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.0909936066631971,
+      "perdida_final": 0.005810075591163519,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_universidad_04",
+      "particion": "entrenamiento",
+      "dominio": "texto",
+      "perdida_inicial": 1.0958118703156412,
+      "perdida_final": 0.006567700927567682,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_inicio_01",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.1184558791965298,
+      "perdida_final": 0.021366664423156177,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_inicio_02",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 0.6983272292024322,
+      "perdida_final": 0.001379709872934826,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "palabra_inicio_03",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.1080817841041917,
+      "perdida_final": 0.004098119844922292,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_inicio_04",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0909888001975454,
+      "perdida_final": 0.0037490035338992897,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_terminacion_01",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.1441215304819055,
+      "perdida_final": 0.0213831863142374,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_terminacion_02",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 0.7078604015240848,
+      "perdida_final": 0.0013077058771459472,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "palabra_terminacion_03",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0888312656753139,
+      "perdida_final": 0.004164292632138251,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_terminacion_04",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0961882527251516,
+      "perdida_final": 0.0040974914896202,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_centro_01",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0815658332663431,
+      "perdida_final": 0.021313743810493148,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_centro_02",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 0.6985242040643663,
+      "perdida_final": 0.0013129003189000284,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "palabra_centro_03",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0992473847396609,
+      "perdida_final": 0.004247214819253366,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_centro_04",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0941559114477921,
+      "perdida_final": 0.0036285786241593773,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_repeticion_01",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.3491482372064405,
+      "perdida_final": 0.005081028113157576,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_repeticion_02",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 0.6890299830503069,
+      "perdida_final": 0.0005944694568952094,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "palabra_repeticion_03",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.1077905908785746,
+      "perdida_final": 0.002814393710994194,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_repeticion_04",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.08809918818124,
+      "perdida_final": 0.001623109066607258,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_parejas_01",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0623837873611368,
+      "perdida_final": 0.013710462209205763,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_parejas_02",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 0.7061779092152621,
+      "perdida_final": 0.001043238175640418,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "palabra_parejas_03",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0709436281427385,
+      "perdida_final": 0.0036827222468399823,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_parejas_04",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0867702539638353,
+      "perdida_final": 0.0030125522808665465,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_prefijos_01",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 0.9961743173838893,
+      "perdida_final": 0.013673049883509023,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_prefijos_02",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 0.7148867884442747,
+      "perdida_final": 0.0010609884787770956,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "palabra_prefijos_03",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0620092433965227,
+      "perdida_final": 0.0034658433892417375,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_prefijos_04",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0975240873429237,
+      "perdida_final": 0.002887193463876398,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_final_oculto_01",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.1363710150742572,
+      "perdida_final": 0.02137479878950795,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_final_oculto_02",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 0.6924268905483406,
+      "perdida_final": 0.0013307761688000537,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "palabra_final_oculto_03",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0803624436729447,
+      "perdida_final": 0.0039000097021439878,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_final_oculto_04",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.089550260079983,
+      "perdida_final": 0.0036589705769721295,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_series_01",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.1566063792474703,
+      "perdida_final": 0.005077539542305046,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_series_02",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 0.7063138891126095,
+      "perdida_final": 0.0006049134738921804,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "palabra_series_03",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0584041825756274,
+      "perdida_final": 0.0026600033271722483,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_series_04",
+      "particion": "entrenamiento",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0776169442777985,
+      "perdida_final": 0.0015358113387374322,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_meteorologia_01",
+      "particion": "validacion",
+      "dominio": "texto",
+      "perdida_inicial": 1.184716047981964,
+      "perdida_final": 0.015815950357344264,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_meteorologia_02",
+      "particion": "validacion",
+      "dominio": "texto",
+      "perdida_inicial": 0.6901346845569934,
+      "perdida_final": 0.001434234749996992,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "texto_meteorologia_03",
+      "particion": "validacion",
+      "dominio": "texto",
+      "perdida_inicial": 1.0936841643730117,
+      "perdida_final": 0.005683832259819642,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_meteorologia_04",
+      "particion": "validacion",
+      "dominio": "texto",
+      "perdida_inicial": 1.1029604029844904,
+      "perdida_final": 0.007514138104621319,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_salas_01",
+      "particion": "validacion",
+      "dominio": "texto",
+      "perdida_inicial": 1.0426503672866547,
+      "perdida_final": 0.015735837404557543,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_salas_02",
+      "particion": "validacion",
+      "dominio": "texto",
+      "perdida_inicial": 0.7067828820885053,
+      "perdida_final": 0.00149799456424828,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "texto_salas_03",
+      "particion": "validacion",
+      "dominio": "texto",
+      "perdida_inicial": 1.1054713906759979,
+      "perdida_final": 0.00601249802709168,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_salas_04",
+      "particion": "validacion",
+      "dominio": "texto",
+      "perdida_inicial": 1.093249998303104,
+      "perdida_final": 0.006322557609201671,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_posicion_fija_01",
+      "particion": "validacion",
+      "dominio": "palabra",
+      "perdida_inicial": 1.1601344563876295,
+      "perdida_final": 0.02138782367480438,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_posicion_fija_02",
+      "particion": "validacion",
+      "dominio": "palabra",
+      "perdida_inicial": 0.7044022565404453,
+      "perdida_final": 0.0013145928123680607,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "palabra_posicion_fija_03",
+      "particion": "validacion",
+      "dominio": "palabra",
+      "perdida_inicial": 1.103993531630137,
+      "perdida_final": 0.004339440295714296,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_posicion_fija_04",
+      "particion": "validacion",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0989987549739957,
+      "perdida_final": 0.004162974602406936,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_silabas_01",
+      "particion": "validacion",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0287929088429872,
+      "perdida_final": 0.01247403085202261,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_silabas_02",
+      "particion": "validacion",
+      "dominio": "palabra",
+      "perdida_inicial": 0.7002147538895781,
+      "perdida_final": 0.001070740244412683,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "palabra_silabas_03",
+      "particion": "validacion",
+      "dominio": "palabra",
+      "perdida_inicial": 1.1140828609654816,
+      "perdida_final": 0.0037551839540891246,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_silabas_04",
+      "particion": "validacion",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0738656842032581,
+      "perdida_final": 0.002932394690922826,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_audiovisual_01",
+      "particion": "evaluacion",
+      "dominio": "texto",
+      "perdida_inicial": 1.096102401559428,
+      "perdida_final": 0.01577614396867279,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_audiovisual_02",
+      "particion": "evaluacion",
+      "dominio": "texto",
+      "perdida_inicial": 0.6886689195416169,
+      "perdida_final": 0.001226541048055969,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "texto_audiovisual_03",
+      "particion": "evaluacion",
+      "dominio": "texto",
+      "perdida_inicial": 1.1136566760852165,
+      "perdida_final": 0.005688428031841069,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_audiovisual_04",
+      "particion": "evaluacion",
+      "dominio": "texto",
+      "perdida_inicial": 1.1015385516917915,
+      "perdida_final": 0.0064465641077558365,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_cartografia_01",
+      "particion": "evaluacion",
+      "dominio": "texto",
+      "perdida_inicial": 1.0925019043637447,
+      "perdida_final": 0.015778735091369442,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_cartografia_02",
+      "particion": "evaluacion",
+      "dominio": "texto",
+      "perdida_inicial": 0.6967148325638357,
+      "perdida_final": 0.0012266684694563427,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "texto_cartografia_03",
+      "particion": "evaluacion",
+      "dominio": "texto",
+      "perdida_inicial": 1.1115811185863744,
+      "perdida_final": 0.005702621593095706,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "texto_cartografia_04",
+      "particion": "evaluacion",
+      "dominio": "texto",
+      "perdida_inicial": 1.102415289862452,
+      "perdida_final": 0.006323204394754484,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_lexico_parcial_01",
+      "particion": "evaluacion",
+      "dominio": "palabra",
+      "perdida_inicial": 1.1006164020854592,
+      "perdida_final": 0.02133594280430117,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_lexico_parcial_02",
+      "particion": "evaluacion",
+      "dominio": "palabra",
+      "perdida_inicial": 0.697310733223417,
+      "perdida_final": 0.0022314926309528137,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "palabra_lexico_parcial_03",
+      "particion": "evaluacion",
+      "dominio": "palabra",
+      "perdida_inicial": 1.1121801607021324,
+      "perdida_final": 0.004240700211705505,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_lexico_parcial_04",
+      "particion": "evaluacion",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0939142702306104,
+      "perdida_final": 0.004028459991761931,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_sellos_01",
+      "particion": "evaluacion",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0940006114359058,
+      "perdida_final": 0.021338205634781882,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_sellos_02",
+      "particion": "evaluacion",
+      "dominio": "palabra",
+      "perdida_inicial": 0.6928907570963402,
+      "perdida_final": 0.001395865760814981,
+      "accuracy": 1.0,
+      "ejemplos_train": 6,
+      "ejemplos_prueba": 4
+    },
+    {
+      "id": "palabra_sellos_03",
+      "particion": "evaluacion",
+      "dominio": "palabra",
+      "perdida_inicial": 1.0802564136426989,
+      "perdida_final": 0.00393586473370916,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    },
+    {
+      "id": "palabra_sellos_04",
+      "particion": "evaluacion",
+      "dominio": "palabra",
+      "perdida_inicial": 1.101594977204056,
+      "perdida_final": 0.003737890735356338,
+      "accuracy": 1.0,
+      "ejemplos_train": 9,
+      "ejemplos_prueba": 6
+    }
+  ],
+  "errores": []
+}

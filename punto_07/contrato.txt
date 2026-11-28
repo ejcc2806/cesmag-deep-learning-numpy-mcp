@@ -1,0 +1,15 @@
+Red neuronal en Python y NumPy para clasificar entradas. Usa una capa oculta de 16
+neuronas, salida softmax estable y entropía cruzada. Entrena con 300 actualizaciones
+de descenso de gradiente por lotes, tasa 0.25 y semilla aleatoria 642. Implementa
+propagación, retropropagación y actualización manual. El caso texto usa TF-IDF
+con vocabulario de entrenamiento y ReLU. El caso palabra usa one-hot posicional
+y tanh. En secuencias, cero es relleno y los IDs válidos van de 0 a 26.
+
+Función preparar(entradas) devuelve el codificador como dict serializable en JSON.
+Función codificar(entradas, codificador) devuelve una matriz NumPy 2D.
+Función fit(X, y, n_clases) devuelve (pesos, perdidas), donde pesos es un dict
+de arrays NumPy y perdidas contiene la pérdida inicial y la de cada actualización.
+Función predict_proba(X, pesos) devuelve una matriz de probabilidades por clase.
+
+El evaluador aporta las clases, los datos y sus pruebas. El código se guarda y
+se entrena por herramientas MCP antes de cargar los pesos para inferir.

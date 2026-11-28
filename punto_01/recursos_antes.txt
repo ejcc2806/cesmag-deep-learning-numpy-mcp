@@ -1,0 +1,47 @@
+Script started on 2026-11-28 16:02:19+00:00 [COMMAND="sh" TERM="linux" TTY="/dev/tty1" COLUMNS="160" LINES="50"]
+$ date -Is
+2026-11-28T16:02:19+00:00
+$ grep PRETTY_NAME /etc/os-release
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+$ uname -m
+aarch64
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       383Mi       639Mi       764Ki       3.0Gi       3.4Gi
+Swap:          3.8Gi          0B       3.8Gi
+$ nproc
+3
+$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           390M  748K  390M   1% /run
+efivarfs        256K  5.0K  251K   2% /sys/firmware/efi/efivars
+/dev/sda2        58G  8.5G   47G  16% /
+tmpfs           2.0G     0  2.0G   0% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/sda1       1.1G  6.4M  1.1G   1% /boot/efi
+tmpfs           390M   12K  390M   1% /run/user/1000
+$ lsblk
+NAME   MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS
+sda      8:0    0   60G  0 disk 
+├─sda1   8:1    0    1G  0 part /boot/efi
+└─sda2   8:2    0 58.9G  0 part /
+sr0     11:0    1 1024M  1 rom  
+$ python3 --version
+Python 3.12.3
+$ python3 /dev/stdin
+>>> import numpy
+>>> print(numpy.__version__)
+1.26.4
+>>> print(numpy.eye(2))
+[[1. 0.]
+ [0. 1.]]
+>>> 
+$ ollama --version
+]11;?\[6nollama version is 0.40.19
+$ systemctl is-active ollama
+active
+$ ollama list
+]11;?\[6nNAME    ID    SIZE    MODIFIED 
+$ exit
+
+Script done on 2026-11-28 16:03:00+00:00 [COMMAND_EXIT_CODE="0"]

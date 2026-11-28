@@ -1,0 +1,3 @@
+modelo,cuantizacion,contexto_tokens,total_s,carga_s,tokens_generados,tokens_por_s,ollama_ram_GB,vm_ram_usada_GiB
+qwen2.5-coder:1.5b-instruct-q4_K_M,Q4_K_M,4096,14.653168651,1.275806154,644,49.17,1.4,1.6
+deepseek-coder:1.3b-instruct-q4_K_M,Q4_K_M,4096,8.35620573,1.016371521,354,51.97,1.7,1.9

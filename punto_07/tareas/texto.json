@@ -1,0 +1,65 @@
+{
+  "tarea": "Clasifica textos cortos en tecnología, deporte y cocina. Usa TF-IDF y una capa oculta ReLU.",
+  "arquitectura": {
+    "representacion": "tfidf",
+    "activacion": "relu"
+  },
+  "entrenamiento": [
+    {
+      "entrada": "servidor codigo programa",
+      "clase": "tecnologia"
+    },
+    {
+      "entrada": "programa algoritmo servidor",
+      "clase": "tecnologia"
+    },
+    {
+      "entrada": "codigo software algoritmo",
+      "clase": "tecnologia"
+    },
+    {
+      "entrada": "software compila codigo",
+      "clase": "tecnologia"
+    },
+    {
+      "entrada": "partido pelota estadio",
+      "clase": "deporte"
+    },
+    {
+      "entrada": "estadio jugador pelota",
+      "clase": "deporte"
+    },
+    {
+      "entrada": "equipo jugador partido",
+      "clase": "deporte"
+    },
+    {
+      "entrada": "pelota equipo partido",
+      "clase": "deporte"
+    },
+    {
+      "entrada": "receta horno masa",
+      "clase": "cocina"
+    },
+    {
+      "entrada": "horno harina receta",
+      "clase": "cocina"
+    },
+    {
+      "entrada": "masa harina cocina",
+      "clase": "cocina"
+    },
+    {
+      "entrada": "harina receta cocina",
+      "clase": "cocina"
+    }
+  ],
+  "consultas": [
+    "algoritmo programa nuevo",
+    "estadio pelota grande",
+    "receta harina lista",
+    "codigo servidor seguro",
+    "equipo partido local",
+    "horno masa caliente"
+  ]
+}

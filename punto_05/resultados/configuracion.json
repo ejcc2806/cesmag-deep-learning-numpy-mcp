@@ -1,0 +1,50 @@
+{
+  "modelos": [
+    {
+      "id": "qwen_base",
+      "nombre": "qwen2.5-coder:1.5b-instruct-q4_K_M",
+      "digest": "d7372fd828518a4d38b1eb196c673c31a85f2ed302b3d1e406c4c2d1b64a0668"
+    },
+    {
+      "id": "qwen_ajustado",
+      "nombre": "Tune_qwen2.5-coder-1.5b:latest",
+      "digest": "c2f3258abe8f8f8333c6ff22e0a8e8f1493f8c6494e65b2746a6048c6f0e6e57"
+    },
+    {
+      "id": "deepseek_base",
+      "nombre": "deepseek-coder:1.3b-instruct-q4_K_M",
+      "digest": "d84d8a1732903df2b7b23ed3a68cdc751ec8f78d9fd54734c88838d81c2e6aaa"
+    },
+    {
+      "id": "deepseek_ajustado",
+      "nombre": "Tune_deepseek-coder-1.3b:latest",
+      "digest": "2bba63e1a42079f1189667efc2fdd78555e77b113be022e8435094ca3d905f8b"
+    }
+  ],
+  "casos": {
+    "texto_audiovisual_01": "Clasifica textos cortos del dominio audiovisual utilizando conteos. Tokeniza palabras en minúsculas y aprende el vocabulario solo con los textos de entrenamiento. Ignora tokens desconocidos. Clases por ID, desde 0: edicion, sonido, luz. Utiliza una capa afín y salida softmax, entropía cruzada, 250 actualizaciones por lotes, tasa 0.4 y semilla 141. Implementa pesos, sesgos, propagación, retropropagación y actualización manual con Python y NumPy.\n\ntrain = ['apertura corte montaje',\n 'paquete montaje secuencia',\n 'zona secuencia corte',\n 'apertura microfono sonido',\n 'paquete sonido ganancia',\n 'zona ganancia microfono',\n 'apertura foco iluminacion',\n 'paquete iluminacion sombra',\n 'zona sombra foco']\nlabels = [0, 0, 0, 1, 1, 1, 2, 2, 2]\nquery = ['CORTE, secuencia registro',\n 'montaje corte tarjeta',\n 'MICROFONO, ganancia registro',\n 'sonido microfono tarjeta',\n 'FOCO, sombra registro',\n 'iluminacion foco tarjeta']\n\nEntrega un único bloque Python con las funciones y sus dependencias. El evaluador ejecutará pruebas externas. encode(train, query) devuelve las matrices (X, Q). fit(X, y) devuelve (estado, historial_de_perdida), con los IDs de clase en y como array NumPy, pérdidas inicial y final incluidas. predict_proba(X, estado) devuelve una matriz (filas, clases). softmax(logits) usa normalización estable por filas. Aprende de X e y en fit.",
+    "texto_cartografia_04": "Clasifica textos cortos del dominio cartografia utilizando tfidf. Tokeniza palabras en minúsculas y aprende el vocabulario solo con los textos de entrenamiento. Ignora tokens desconocidos. Usa IDF suavizada log((1+n)/(1+df))+1 y normalización L2 por fila. Clases por ID, desde 0: relieve, hidrografia, simbolos. Utiliza capa oculta de 15 neuronas con relu y salida softmax, entropía cruzada, 250 actualizaciones por lotes, tasa 0.25 y semilla 148. Implementa pesos, sesgos, propagación, retropropagación y actualización manual con Python y NumPy.\n\ntrain = ['apertura ladera altura ladera',\n 'paquete altura pendiente altura',\n 'zona pendiente ladera pendiente',\n 'apertura rio cauce rio',\n 'paquete cauce afluente cauce',\n 'zona afluente rio afluente',\n 'apertura leyenda icono leyenda',\n 'paquete icono coordenadas icono',\n 'zona coordenadas leyenda coordenadas']\nlabels = [0, 0, 0, 1, 1, 1, 2, 2, 2]\nquery = ['LADERA, pendiente registro',\n 'altura ladera tarjeta',\n 'RIO, afluente registro',\n 'cauce rio tarjeta',\n 'LEYENDA, coordenadas registro',\n 'icono leyenda tarjeta']\n\nEntrega un único bloque Python con las funciones y sus dependencias. El evaluador ejecutará pruebas externas. encode(train, query) devuelve las matrices (X, Q). fit(X, y) devuelve (estado, historial_de_perdida), con los IDs de clase en y como array NumPy, pérdidas inicial y final incluidas. predict_proba(X, estado) devuelve una matriz (filas, clases). softmax(logits) usa normalización estable por filas. Aprende de X e y en fit.",
+    "palabra_lexico_parcial_03": "Para el corpus sintético lexico_parcial, predice la última letra omitida a partir de secuencias de IDs (a=1, z=26, 0=relleno). Usa representación posicional e ignora los ceros de relleno. Rechaza IDs inválidos. Clases por ID, desde 0: e, i, u. Utiliza capa oculta de 10 neuronas con tanh y salida softmax, entropía cruzada, 250 actualizaciones por lotes, tasa 0.35 y semilla 143. Implementa pesos, sesgos, propagación, retropropagación y actualización manual con Python y NumPy.\n\ntrain = [[7, 1, 5, 9, 15, 5, 0, 0],\n [7, 15, 9, 21, 1, 5, 0, 0],\n [7, 5, 21, 15, 1, 5, 0, 0],\n [13, 1, 5, 9, 15, 5, 0, 0],\n [13, 15, 9, 21, 1, 5, 0, 0],\n [13, 5, 21, 15, 1, 5, 0, 0],\n [18, 1, 5, 9, 15, 5, 0, 0],\n [18, 15, 9, 21, 1, 5, 0, 0],\n [18, 5, 21, 15, 1, 5, 0, 0]]\nlabels = [0, 0, 0, 1, 1, 1, 2, 2, 2]\nquery = [[7, 21, 9, 1, 5, 5, 0, 0],\n [7, 1, 21, 9, 15, 5, 0, 0],\n [13, 21, 9, 1, 5, 5, 0, 0],\n [13, 1, 21, 9, 15, 5, 0, 0],\n [18, 21, 9, 1, 5, 5, 0, 0],\n [18, 1, 21, 9, 15, 5, 0, 0]]\n\nEntrega un único bloque Python con las funciones y sus dependencias. El evaluador ejecutará pruebas externas. encode(sequences) devuelve la matriz X. La secuencia de ceros se codifica en cero. fit(X, y) devuelve (estado, historial_de_perdida), con los IDs de clase en y como array NumPy, pérdidas inicial y final incluidas. predict_proba(X, estado) devuelve una matriz (filas, clases). softmax(logits) usa normalización estable por filas. Aprende de X e y en fit.",
+    "palabra_sellos_02": "Para el corpus sintético sellos, infiere la categoría del patrón final a partir de secuencias de IDs (a=1, z=26, 0=relleno). Usa representación posicional e ignora los ceros de relleno. Rechaza IDs inválidos. Clases por ID, desde 0: patron_c, patron_s. Utiliza capa oculta de 9 neuronas con relu y salida softmax, entropía cruzada, 250 actualizaciones por lotes, tasa 0.32 y semilla 146. Implementa pesos, sesgos, propagación, retropropagación y actualización manual con Python y NumPy.\n\ntrain = [[5, 1, 5, 9, 15, 3, 0],\n [5, 15, 9, 21, 1, 3, 0],\n [5, 5, 21, 15, 1, 3, 0],\n [5, 1, 5, 9, 15, 19, 0],\n [5, 15, 9, 21, 1, 19, 0],\n [5, 5, 21, 15, 1, 19, 0]]\nlabels = [0, 0, 0, 1, 1, 1]\nquery = [[5, 21, 9, 1, 5, 3, 0],\n [5, 1, 21, 9, 15, 3, 0],\n [5, 21, 9, 1, 5, 19, 0],\n [5, 1, 21, 9, 15, 19, 0]]\n\nEntrega un único bloque Python con las funciones y sus dependencias. El evaluador ejecutará pruebas externas. encode(sequences) devuelve la matriz X. La secuencia de ceros se codifica en cero. fit(X, y) devuelve (estado, historial_de_perdida), con los IDs de clase en y como array NumPy, pérdidas inicial y final incluidas. predict_proba(X, estado) devuelve una matriz (filas, clases). softmax(logits) usa normalización estable por filas. Aprende de X e y en fit."
+  },
+  "muestras_por_caso": 5,
+  "opciones": {
+    "num_ctx": 3072,
+    "num_predict": 1400,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 40,
+    "num_thread": 3
+  },
+  "dataset_sha256": {
+    "evaluacion_prompts.jsonl": "920e3d09b2981a1b8d44d75258f2f599acab4acb85829a65e6e10d2408a75f2b",
+    "evaluacion_referencias.jsonl": "1f985901c977c6365a42c73d60a18169033128dc995607a14eae3c73bbcc1ddc",
+    "train.jsonl": "bc948ca2e3dd1fd2cc33d5af64d19de0a41eba92903ae5131b5a09d7fd28be67",
+    "validation.jsonl": "cdefc08b930ab541186a5de0c5961a968dd2fc6c7bf5b3ca78de215a302d9089"
+  },
+  "validador_sha256": "b99fe0f50ff2071ca2eb27786690ed1856e75ec49a21301eaf42175efb0b3c28",
+  "benchmark_sha256": "2998725e5610740117d7d5c44dfeca1815cee29312aec2b090c14920ce0af187",
+  "ollama": "0.40.19",
+  "python": "3.12.3",
+  "arquitectura": "aarch64"
+}

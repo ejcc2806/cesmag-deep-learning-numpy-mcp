@@ -1,0 +1,8 @@
+{
+  "archivo": "Tune_deepseek-coder-1.3b-Q4_K_M.gguf",
+  "sha256": "3ffe039a860ac76edfa24cccffe5606b04fab7f922bb177f3cfd727bf7238f25",
+  "bytes": 873454592,
+  "cuantizacion": "Q4_K_M",
+  "llama_cpp_revision": "115deee8ecfbbacb1ab8a6137b62aac1f2f0724d",
+  "segundos_exportacion": 333.508
+}

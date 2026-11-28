@@ -1,0 +1,2396 @@
+{
+  "n_repeticiones": 5,
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "cpus_detectadas": 3,
+  "sesion_mcp": {
+    "primera_lectura_utc": "2026-11-28T20:26:04.465627+00:00",
+    "ultima_inferencia_utc": "2026-11-28T20:28:43.425702+00:00",
+    "ventana_observada_segundos": 158.96
+  },
+  "casos": {
+    "texto": {
+      "sha256_tarea": "863d7853b13ebbd6029255bf44e270c1473b07f5f0cff6313ffcb441a6526038",
+      "original": {
+        "p6_nueva": 2.948395,
+        "p6_cache": 0.001259,
+        "p7_herramientas": 0.120218
+      },
+      "auditoria": {
+        "p6": {
+          "aciertos": 6,
+          "consultas": 6,
+          "predicciones": [
+            "tecnologia",
+            "deporte",
+            "cocina",
+            "tecnologia",
+            "deporte",
+            "cocina"
+          ],
+          "perdida_inicial": 1.1027709201426072,
+          "perdida_final": 0.005267390340463314,
+          "valores_perdida": 301,
+          "softmax_extremo": "OK",
+          "forma_entrada": [
+            6,
+            16
+          ],
+          "forma_W1": [
+            16,
+            16
+          ],
+          "forma_W2": [
+            16,
+            3
+          ],
+          "importaciones": [
+            "numpy",
+            "re"
+          ],
+          "bytes_pesos": 3307,
+          "funciones": 7,
+          "sha256_codigo": "11b2036f8d862cc3b740702cf52113b366bc282c4879541ed7f9a228745d1344"
+        },
+        "p7": {
+          "aciertos": 6,
+          "consultas": 6,
+          "predicciones": [
+            "tecnologia",
+            "deporte",
+            "cocina",
+            "tecnologia",
+            "deporte",
+            "cocina"
+          ],
+          "perdida_inicial": 1.1429024484629686,
+          "perdida_final": 0.004723204256387262,
+          "valores_perdida": 301,
+          "softmax_extremo": "OK",
+          "forma_entrada": [
+            6,
+            16
+          ],
+          "forma_W1": [
+            16,
+            16
+          ],
+          "forma_W2": [
+            16,
+            3
+          ],
+          "importaciones": [
+            "numpy",
+            "re"
+          ],
+          "bytes_pesos": 3314,
+          "funciones": 7,
+          "sha256_codigo": "1c5a41fe94a64e88ad7766a712a1dc56d4a11b156324fcc1b0f880e754d7ca18"
+        }
+      },
+      "muestras": {
+        "p6_nueva": [
+          {
+            "clases": [
+              "tecnologia",
+              "deporte",
+              "cocina",
+              "tecnologia",
+              "deporte",
+              "cocina"
+            ],
+            "cpu_segundos": 0.059214,
+            "rss_max_proceso_kib": 37224,
+            "detalle": {
+              "ruta": "cache_miss",
+              "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+              "firma": "ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+              "arquitectura": {
+                "activacion": "relu",
+                "neuronas": 16,
+                "pasos": 300,
+                "representacion": "tfidf",
+                "tasa": 0.25
+              },
+              "artefacto": "/home/edwin/evidencias/punto_08/resultados/.mediciones-1uld72ev/p6/ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+              "ollama_invocado": true,
+              "sintesis_ejecutada": true,
+              "entrenado": true,
+              "segundos": {
+                "ollama": 2.96264,
+                "sintesis": 0.002588,
+                "entrenamiento": 0.006837,
+                "inferencia": 9.1e-05,
+                "total": 2.974449
+              },
+              "perdida_inicial": 1.1027709201426072,
+              "perdida_final": 0.005267390340463314,
+              "predicciones": [
+                {
+                  "entrada": "algoritmo programa nuevo",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.009318720861562197,
+                    "deporte": 0.011084762348788392,
+                    "tecnologia": 0.9795965167896493
+                  }
+                },
+                {
+                  "entrada": "estadio pelota grande",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.013431336593419843,
+                    "deporte": 0.9783295150594162,
+                    "tecnologia": 0.008239148347163912
+                  }
+                },
+                {
+                  "entrada": "receta harina lista",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9911252306465913,
+                    "deporte": 0.0050925611177750005,
+                    "tecnologia": 0.0037822082356334984
+                  }
+                },
+                {
+                  "entrada": "codigo servidor seguro",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.00496377809307218,
+                    "deporte": 0.002910545869480729,
+                    "tecnologia": 0.9921256760374471
+                  }
+                },
+                {
+                  "entrada": "equipo partido local",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.0089993729844346,
+                    "deporte": 0.985414304630802,
+                    "tecnologia": 0.005586322384763151
+                  }
+                },
+                {
+                  "entrada": "horno masa caliente",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.982601279322443,
+                    "deporte": 0.00821398106945177,
+                    "tecnologia": 0.009184739608105359
+                  }
+                }
+              ]
+            },
+            "total_subproceso_segundos": 3.027976,
+            "rss_ollama_runner_kib": 1342088
+          }
+        ],
+        "p6_cache": [
+          {
+            "clases": [
+              "tecnologia",
+              "deporte",
+              "cocina",
+              "tecnologia",
+              "deporte",
+              "cocina"
+            ],
+            "cpu_segundos": 0.039901,
+            "rss_max_proceso_kib": 35172,
+            "detalle": {
+              "ruta": "cache_hit",
+              "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+              "firma": "ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+              "arquitectura": {
+                "activacion": "relu",
+                "neuronas": 16,
+                "pasos": 300,
+                "representacion": "tfidf",
+                "tasa": 0.25
+              },
+              "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+              "ollama_invocado": false,
+              "sintesis_ejecutada": false,
+              "entrenado": false,
+              "segundos": {
+                "ollama": 0.0,
+                "sintesis": 0.0,
+                "entrenamiento": 0.0,
+                "inferencia": 0.000137,
+                "total": 0.001929
+              },
+              "perdida_inicial": 1.1027709201426072,
+              "perdida_final": 0.005267390340463314,
+              "predicciones": [
+                {
+                  "entrada": "algoritmo programa nuevo",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.009318720861562197,
+                    "deporte": 0.011084762348788392,
+                    "tecnologia": 0.9795965167896493
+                  }
+                },
+                {
+                  "entrada": "estadio pelota grande",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.013431336593419843,
+                    "deporte": 0.9783295150594162,
+                    "tecnologia": 0.008239148347163912
+                  }
+                },
+                {
+                  "entrada": "receta harina lista",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9911252306465913,
+                    "deporte": 0.0050925611177750005,
+                    "tecnologia": 0.0037822082356334984
+                  }
+                },
+                {
+                  "entrada": "codigo servidor seguro",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.00496377809307218,
+                    "deporte": 0.002910545869480729,
+                    "tecnologia": 0.9921256760374471
+                  }
+                },
+                {
+                  "entrada": "equipo partido local",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.0089993729844346,
+                    "deporte": 0.985414304630802,
+                    "tecnologia": 0.005586322384763151
+                  }
+                },
+                {
+                  "entrada": "horno masa caliente",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.982601279322443,
+                    "deporte": 0.00821398106945177,
+                    "tecnologia": 0.009184739608105359
+                  }
+                }
+              ]
+            },
+            "total_subproceso_segundos": 0.04811,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "tecnologia",
+              "deporte",
+              "cocina",
+              "tecnologia",
+              "deporte",
+              "cocina"
+            ],
+            "cpu_segundos": 0.039113,
+            "rss_max_proceso_kib": 35176,
+            "detalle": {
+              "ruta": "cache_hit",
+              "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+              "firma": "ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+              "arquitectura": {
+                "activacion": "relu",
+                "neuronas": 16,
+                "pasos": 300,
+                "representacion": "tfidf",
+                "tasa": 0.25
+              },
+              "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+              "ollama_invocado": false,
+              "sintesis_ejecutada": false,
+              "entrenado": false,
+              "segundos": {
+                "ollama": 0.0,
+                "sintesis": 0.0,
+                "entrenamiento": 0.0,
+                "inferencia": 0.000127,
+                "total": 0.001835
+              },
+              "perdida_inicial": 1.1027709201426072,
+              "perdida_final": 0.005267390340463314,
+              "predicciones": [
+                {
+                  "entrada": "algoritmo programa nuevo",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.009318720861562197,
+                    "deporte": 0.011084762348788392,
+                    "tecnologia": 0.9795965167896493
+                  }
+                },
+                {
+                  "entrada": "estadio pelota grande",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.013431336593419843,
+                    "deporte": 0.9783295150594162,
+                    "tecnologia": 0.008239148347163912
+                  }
+                },
+                {
+                  "entrada": "receta harina lista",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9911252306465913,
+                    "deporte": 0.0050925611177750005,
+                    "tecnologia": 0.0037822082356334984
+                  }
+                },
+                {
+                  "entrada": "codigo servidor seguro",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.00496377809307218,
+                    "deporte": 0.002910545869480729,
+                    "tecnologia": 0.9921256760374471
+                  }
+                },
+                {
+                  "entrada": "equipo partido local",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.0089993729844346,
+                    "deporte": 0.985414304630802,
+                    "tecnologia": 0.005586322384763151
+                  }
+                },
+                {
+                  "entrada": "horno masa caliente",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.982601279322443,
+                    "deporte": 0.00821398106945177,
+                    "tecnologia": 0.009184739608105359
+                  }
+                }
+              ]
+            },
+            "total_subproceso_segundos": 0.046976,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "tecnologia",
+              "deporte",
+              "cocina",
+              "tecnologia",
+              "deporte",
+              "cocina"
+            ],
+            "cpu_segundos": 0.039181,
+            "rss_max_proceso_kib": 35176,
+            "detalle": {
+              "ruta": "cache_hit",
+              "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+              "firma": "ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+              "arquitectura": {
+                "activacion": "relu",
+                "neuronas": 16,
+                "pasos": 300,
+                "representacion": "tfidf",
+                "tasa": 0.25
+              },
+              "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+              "ollama_invocado": false,
+              "sintesis_ejecutada": false,
+              "entrenado": false,
+              "segundos": {
+                "ollama": 0.0,
+                "sintesis": 0.0,
+                "entrenamiento": 0.0,
+                "inferencia": 0.000123,
+                "total": 0.001834
+              },
+              "perdida_inicial": 1.1027709201426072,
+              "perdida_final": 0.005267390340463314,
+              "predicciones": [
+                {
+                  "entrada": "algoritmo programa nuevo",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.009318720861562197,
+                    "deporte": 0.011084762348788392,
+                    "tecnologia": 0.9795965167896493
+                  }
+                },
+                {
+                  "entrada": "estadio pelota grande",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.013431336593419843,
+                    "deporte": 0.9783295150594162,
+                    "tecnologia": 0.008239148347163912
+                  }
+                },
+                {
+                  "entrada": "receta harina lista",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9911252306465913,
+                    "deporte": 0.0050925611177750005,
+                    "tecnologia": 0.0037822082356334984
+                  }
+                },
+                {
+                  "entrada": "codigo servidor seguro",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.00496377809307218,
+                    "deporte": 0.002910545869480729,
+                    "tecnologia": 0.9921256760374471
+                  }
+                },
+                {
+                  "entrada": "equipo partido local",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.0089993729844346,
+                    "deporte": 0.985414304630802,
+                    "tecnologia": 0.005586322384763151
+                  }
+                },
+                {
+                  "entrada": "horno masa caliente",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.982601279322443,
+                    "deporte": 0.00821398106945177,
+                    "tecnologia": 0.009184739608105359
+                  }
+                }
+              ]
+            },
+            "total_subproceso_segundos": 0.046662,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "tecnologia",
+              "deporte",
+              "cocina",
+              "tecnologia",
+              "deporte",
+              "cocina"
+            ],
+            "cpu_segundos": 0.038485,
+            "rss_max_proceso_kib": 35176,
+            "detalle": {
+              "ruta": "cache_hit",
+              "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+              "firma": "ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+              "arquitectura": {
+                "activacion": "relu",
+                "neuronas": 16,
+                "pasos": 300,
+                "representacion": "tfidf",
+                "tasa": 0.25
+              },
+              "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+              "ollama_invocado": false,
+              "sintesis_ejecutada": false,
+              "entrenado": false,
+              "segundos": {
+                "ollama": 0.0,
+                "sintesis": 0.0,
+                "entrenamiento": 0.0,
+                "inferencia": 0.000123,
+                "total": 0.001835
+              },
+              "perdida_inicial": 1.1027709201426072,
+              "perdida_final": 0.005267390340463314,
+              "predicciones": [
+                {
+                  "entrada": "algoritmo programa nuevo",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.009318720861562197,
+                    "deporte": 0.011084762348788392,
+                    "tecnologia": 0.9795965167896493
+                  }
+                },
+                {
+                  "entrada": "estadio pelota grande",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.013431336593419843,
+                    "deporte": 0.9783295150594162,
+                    "tecnologia": 0.008239148347163912
+                  }
+                },
+                {
+                  "entrada": "receta harina lista",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9911252306465913,
+                    "deporte": 0.0050925611177750005,
+                    "tecnologia": 0.0037822082356334984
+                  }
+                },
+                {
+                  "entrada": "codigo servidor seguro",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.00496377809307218,
+                    "deporte": 0.002910545869480729,
+                    "tecnologia": 0.9921256760374471
+                  }
+                },
+                {
+                  "entrada": "equipo partido local",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.0089993729844346,
+                    "deporte": 0.985414304630802,
+                    "tecnologia": 0.005586322384763151
+                  }
+                },
+                {
+                  "entrada": "horno masa caliente",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.982601279322443,
+                    "deporte": 0.00821398106945177,
+                    "tecnologia": 0.009184739608105359
+                  }
+                }
+              ]
+            },
+            "total_subproceso_segundos": 0.046834,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "tecnologia",
+              "deporte",
+              "cocina",
+              "tecnologia",
+              "deporte",
+              "cocina"
+            ],
+            "cpu_segundos": 0.038919,
+            "rss_max_proceso_kib": 35176,
+            "detalle": {
+              "ruta": "cache_hit",
+              "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+              "firma": "ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+              "arquitectura": {
+                "activacion": "relu",
+                "neuronas": 16,
+                "pasos": 300,
+                "representacion": "tfidf",
+                "tasa": 0.25
+              },
+              "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/ffb0c52624ceaab4d0a5208564b110291eaae537ae7c4e0d1bed716ecf23d46b",
+              "ollama_invocado": false,
+              "sintesis_ejecutada": false,
+              "entrenado": false,
+              "segundos": {
+                "ollama": 0.0,
+                "sintesis": 0.0,
+                "entrenamiento": 0.0,
+                "inferencia": 0.000123,
+                "total": 0.001843
+              },
+              "perdida_inicial": 1.1027709201426072,
+              "perdida_final": 0.005267390340463314,
+              "predicciones": [
+                {
+                  "entrada": "algoritmo programa nuevo",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.009318720861562197,
+                    "deporte": 0.011084762348788392,
+                    "tecnologia": 0.9795965167896493
+                  }
+                },
+                {
+                  "entrada": "estadio pelota grande",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.013431336593419843,
+                    "deporte": 0.9783295150594162,
+                    "tecnologia": 0.008239148347163912
+                  }
+                },
+                {
+                  "entrada": "receta harina lista",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9911252306465913,
+                    "deporte": 0.0050925611177750005,
+                    "tecnologia": 0.0037822082356334984
+                  }
+                },
+                {
+                  "entrada": "codigo servidor seguro",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.00496377809307218,
+                    "deporte": 0.002910545869480729,
+                    "tecnologia": 0.9921256760374471
+                  }
+                },
+                {
+                  "entrada": "equipo partido local",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.0089993729844346,
+                    "deporte": 0.985414304630802,
+                    "tecnologia": 0.005586322384763151
+                  }
+                },
+                {
+                  "entrada": "horno masa caliente",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.982601279322443,
+                    "deporte": 0.00821398106945177,
+                    "tecnologia": 0.009184739608105359
+                  }
+                }
+              ]
+            },
+            "total_subproceso_segundos": 0.046341,
+            "rss_ollama_runner_kib": 0
+          }
+        ],
+        "p7_mcp": [
+          {
+            "clases": [
+              "tecnologia",
+              "deporte",
+              "cocina",
+              "tecnologia",
+              "deporte",
+              "cocina"
+            ],
+            "cpu_segundos": 0.068706,
+            "rss_max_proceso_kib": 34164,
+            "detalle": {
+              "estado": "inferido",
+              "pesos_cargados": "/home/edwin/evidencias/punto_08/resultados/.mediciones-1uld72ev/mcp/texto/modelo/pesos.npz",
+              "predicciones": [
+                {
+                  "entrada": "algoritmo programa nuevo",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.008234027804434187,
+                    "deporte": 0.03339272743727702,
+                    "tecnologia": 0.9583732447582889
+                  }
+                },
+                {
+                  "entrada": "estadio pelota grande",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.015285557164952474,
+                    "deporte": 0.9757970167016767,
+                    "tecnologia": 0.00891742613337067
+                  }
+                },
+                {
+                  "entrada": "receta harina lista",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9855883554158985,
+                    "deporte": 0.007775248690033603,
+                    "tecnologia": 0.006636395894067966
+                  }
+                },
+                {
+                  "entrada": "codigo servidor seguro",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.004088523816615974,
+                    "deporte": 0.001361965229185248,
+                    "tecnologia": 0.9945495109541989
+                  }
+                },
+                {
+                  "entrada": "equipo partido local",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.0070257136569774874,
+                    "deporte": 0.9891681905680331,
+                    "tecnologia": 0.00380609577498939
+                  }
+                },
+                {
+                  "entrada": "horno masa caliente",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9922840728087565,
+                    "deporte": 0.0022468844304927094,
+                    "tecnologia": 0.005469042760750734
+                  }
+                }
+              ],
+              "caso": "texto",
+              "segundos_herramienta": 0.041987
+            },
+            "total_subproceso_segundos": 0.071388,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "tecnologia",
+              "deporte",
+              "cocina",
+              "tecnologia",
+              "deporte",
+              "cocina"
+            ],
+            "cpu_segundos": 0.068607,
+            "rss_max_proceso_kib": 34164,
+            "detalle": {
+              "estado": "inferido",
+              "pesos_cargados": "/home/edwin/evidencias/punto_08/resultados/.mediciones-1uld72ev/mcp/texto/modelo/pesos.npz",
+              "predicciones": [
+                {
+                  "entrada": "algoritmo programa nuevo",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.008234027804434187,
+                    "deporte": 0.03339272743727702,
+                    "tecnologia": 0.9583732447582889
+                  }
+                },
+                {
+                  "entrada": "estadio pelota grande",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.015285557164952474,
+                    "deporte": 0.9757970167016767,
+                    "tecnologia": 0.00891742613337067
+                  }
+                },
+                {
+                  "entrada": "receta harina lista",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9855883554158985,
+                    "deporte": 0.007775248690033603,
+                    "tecnologia": 0.006636395894067966
+                  }
+                },
+                {
+                  "entrada": "codigo servidor seguro",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.004088523816615974,
+                    "deporte": 0.001361965229185248,
+                    "tecnologia": 0.9945495109541989
+                  }
+                },
+                {
+                  "entrada": "equipo partido local",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.0070257136569774874,
+                    "deporte": 0.9891681905680331,
+                    "tecnologia": 0.00380609577498939
+                  }
+                },
+                {
+                  "entrada": "horno masa caliente",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9922840728087565,
+                    "deporte": 0.0022468844304927094,
+                    "tecnologia": 0.005469042760750734
+                  }
+                }
+              ],
+              "caso": "texto",
+              "segundos_herramienta": 0.042226
+            },
+            "total_subproceso_segundos": 0.071354,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "tecnologia",
+              "deporte",
+              "cocina",
+              "tecnologia",
+              "deporte",
+              "cocina"
+            ],
+            "cpu_segundos": 0.068123,
+            "rss_max_proceso_kib": 34164,
+            "detalle": {
+              "estado": "inferido",
+              "pesos_cargados": "/home/edwin/evidencias/punto_08/resultados/.mediciones-1uld72ev/mcp/texto/modelo/pesos.npz",
+              "predicciones": [
+                {
+                  "entrada": "algoritmo programa nuevo",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.008234027804434187,
+                    "deporte": 0.03339272743727702,
+                    "tecnologia": 0.9583732447582889
+                  }
+                },
+                {
+                  "entrada": "estadio pelota grande",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.015285557164952474,
+                    "deporte": 0.9757970167016767,
+                    "tecnologia": 0.00891742613337067
+                  }
+                },
+                {
+                  "entrada": "receta harina lista",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9855883554158985,
+                    "deporte": 0.007775248690033603,
+                    "tecnologia": 0.006636395894067966
+                  }
+                },
+                {
+                  "entrada": "codigo servidor seguro",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.004088523816615974,
+                    "deporte": 0.001361965229185248,
+                    "tecnologia": 0.9945495109541989
+                  }
+                },
+                {
+                  "entrada": "equipo partido local",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.0070257136569774874,
+                    "deporte": 0.9891681905680331,
+                    "tecnologia": 0.00380609577498939
+                  }
+                },
+                {
+                  "entrada": "horno masa caliente",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9922840728087565,
+                    "deporte": 0.0022468844304927094,
+                    "tecnologia": 0.005469042760750734
+                  }
+                }
+              ],
+              "caso": "texto",
+              "segundos_herramienta": 0.041952
+            },
+            "total_subproceso_segundos": 0.071004,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "tecnologia",
+              "deporte",
+              "cocina",
+              "tecnologia",
+              "deporte",
+              "cocina"
+            ],
+            "cpu_segundos": 0.068482,
+            "rss_max_proceso_kib": 34164,
+            "detalle": {
+              "estado": "inferido",
+              "pesos_cargados": "/home/edwin/evidencias/punto_08/resultados/.mediciones-1uld72ev/mcp/texto/modelo/pesos.npz",
+              "predicciones": [
+                {
+                  "entrada": "algoritmo programa nuevo",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.008234027804434187,
+                    "deporte": 0.03339272743727702,
+                    "tecnologia": 0.9583732447582889
+                  }
+                },
+                {
+                  "entrada": "estadio pelota grande",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.015285557164952474,
+                    "deporte": 0.9757970167016767,
+                    "tecnologia": 0.00891742613337067
+                  }
+                },
+                {
+                  "entrada": "receta harina lista",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9855883554158985,
+                    "deporte": 0.007775248690033603,
+                    "tecnologia": 0.006636395894067966
+                  }
+                },
+                {
+                  "entrada": "codigo servidor seguro",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.004088523816615974,
+                    "deporte": 0.001361965229185248,
+                    "tecnologia": 0.9945495109541989
+                  }
+                },
+                {
+                  "entrada": "equipo partido local",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.0070257136569774874,
+                    "deporte": 0.9891681905680331,
+                    "tecnologia": 0.00380609577498939
+                  }
+                },
+                {
+                  "entrada": "horno masa caliente",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9922840728087565,
+                    "deporte": 0.0022468844304927094,
+                    "tecnologia": 0.005469042760750734
+                  }
+                }
+              ],
+              "caso": "texto",
+              "segundos_herramienta": 0.042116
+            },
+            "total_subproceso_segundos": 0.071243,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "tecnologia",
+              "deporte",
+              "cocina",
+              "tecnologia",
+              "deporte",
+              "cocina"
+            ],
+            "cpu_segundos": 0.068137,
+            "rss_max_proceso_kib": 34164,
+            "detalle": {
+              "estado": "inferido",
+              "pesos_cargados": "/home/edwin/evidencias/punto_08/resultados/.mediciones-1uld72ev/mcp/texto/modelo/pesos.npz",
+              "predicciones": [
+                {
+                  "entrada": "algoritmo programa nuevo",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.008234027804434187,
+                    "deporte": 0.03339272743727702,
+                    "tecnologia": 0.9583732447582889
+                  }
+                },
+                {
+                  "entrada": "estadio pelota grande",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.015285557164952474,
+                    "deporte": 0.9757970167016767,
+                    "tecnologia": 0.00891742613337067
+                  }
+                },
+                {
+                  "entrada": "receta harina lista",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9855883554158985,
+                    "deporte": 0.007775248690033603,
+                    "tecnologia": 0.006636395894067966
+                  }
+                },
+                {
+                  "entrada": "codigo servidor seguro",
+                  "clase": "tecnologia",
+                  "probabilidades": {
+                    "cocina": 0.004088523816615974,
+                    "deporte": 0.001361965229185248,
+                    "tecnologia": 0.9945495109541989
+                  }
+                },
+                {
+                  "entrada": "equipo partido local",
+                  "clase": "deporte",
+                  "probabilidades": {
+                    "cocina": 0.0070257136569774874,
+                    "deporte": 0.9891681905680331,
+                    "tecnologia": 0.00380609577498939
+                  }
+                },
+                {
+                  "entrada": "horno masa caliente",
+                  "clase": "cocina",
+                  "probabilidades": {
+                    "cocina": 0.9922840728087565,
+                    "deporte": 0.0022468844304927094,
+                    "tecnologia": 0.005469042760750734
+                  }
+                }
+              ],
+              "caso": "texto",
+              "segundos_herramienta": 0.041942
+            },
+            "total_subproceso_segundos": 0.070974,
+            "rss_ollama_runner_kib": 0
+          }
+        ]
+      }
+    },
+    "palabra": {
+      "sha256_tarea": "17b292786136bd5f4b18b26d0943dbbc24a8fca861090845777db7b1cbe65818",
+      "original": {
+        "p6_nueva": 3.057451,
+        "p6_cache": 0.001311,
+        "p7_herramientas": 0.118601
+      },
+      "auditoria": {
+        "p6": {
+          "aciertos": 6,
+          "consultas": 6,
+          "predicciones": [
+            "inicial_b",
+            "inicial_m",
+            "inicial_r",
+            "inicial_b",
+            "inicial_m",
+            "inicial_r"
+          ],
+          "perdida_inicial": 1.0858052167637364,
+          "perdida_final": 0.004515610584382,
+          "valores_perdida": 301,
+          "softmax_extremo": "OK",
+          "forma_entrada": [
+            6,
+            130
+          ],
+          "forma_W1": [
+            130,
+            16
+          ],
+          "forma_W2": [
+            16,
+            3
+          ],
+          "importaciones": [
+            "numpy",
+            "re"
+          ],
+          "bytes_pesos": 17242,
+          "funciones": 7,
+          "sha256_codigo": "30ccf5123dc61212c671e7b237e3ec7e6193e9cb237180e0160444fa9dbe652f"
+        },
+        "p7": {
+          "aciertos": 6,
+          "consultas": 6,
+          "predicciones": [
+            "inicial_b",
+            "inicial_m",
+            "inicial_r",
+            "inicial_b",
+            "inicial_m",
+            "inicial_r"
+          ],
+          "perdida_inicial": 1.1047278312623023,
+          "perdida_final": 0.0037624563615600575,
+          "valores_perdida": 301,
+          "softmax_extremo": "OK",
+          "forma_entrada": [
+            6,
+            130
+          ],
+          "forma_W1": [
+            130,
+            16
+          ],
+          "forma_W2": [
+            16,
+            3
+          ],
+          "importaciones": [
+            "numpy"
+          ],
+          "bytes_pesos": 17195,
+          "funciones": 6,
+          "sha256_codigo": "e530d096abcb82e6ce01f0f29d34eec3bc1db7dc05e165a1b7373c5aaede90d3"
+        }
+      },
+      "muestras": {
+        "p6_nueva": [
+          {
+            "clases": [
+              "inicial_b",
+              "inicial_m",
+              "inicial_r",
+              "inicial_b",
+              "inicial_m",
+              "inicial_r"
+            ],
+            "cpu_segundos": 0.062929,
+            "rss_max_proceso_kib": 37212,
+            "detalle": {
+              "ruta": "cache_miss",
+              "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+              "firma": "5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+              "arquitectura": {
+                "activacion": "tanh",
+                "neuronas": 16,
+                "pasos": 300,
+                "representacion": "posicional",
+                "tasa": 0.25
+              },
+              "artefacto": "/home/edwin/evidencias/punto_08/resultados/.mediciones-1uld72ev/p6/5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+              "ollama_invocado": true,
+              "sintesis_ejecutada": true,
+              "entrenado": true,
+              "segundos": {
+                "ollama": 3.046192,
+                "sintesis": 0.000698,
+                "entrenamiento": 0.011831,
+                "inferencia": 8.4e-05,
+                "total": 3.06133
+              },
+              "perdida_inicial": 1.0858052167637364,
+              "perdida_final": 0.004515610584382,
+              "predicciones": [
+                {
+                  "entrada": [
+                    2,
+                    21,
+                    9
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9910223212734236,
+                    "inicial_m": 0.005503562221399429,
+                    "inicial_r": 0.0034741165051769833
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    5,
+                    1,
+                    9
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0017201845186227297,
+                    "inicial_m": 0.9938609360918785,
+                    "inicial_r": 0.004418879389498615
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    21,
+                    5,
+                    0
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.002424032862712804,
+                    "inicial_m": 0.003136938352506708,
+                    "inicial_r": 0.9944390287847805
+                  }
+                },
+                {
+                  "entrada": [
+                    2,
+                    5,
+                    15,
+                    0
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.993991932120865,
+                    "inicial_m": 0.002302196258759448,
+                    "inicial_r": 0.0037058716203755937
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    21,
+                    1,
+                    0
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0011750101602074762,
+                    "inicial_m": 0.9964498144141599,
+                    "inicial_r": 0.0023751754256325737
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    9,
+                    21
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.0026409511383173488,
+                    "inicial_m": 0.002116350105085815,
+                    "inicial_r": 0.995242698756597
+                  }
+                }
+              ]
+            },
+            "total_subproceso_segundos": 3.110183,
+            "rss_ollama_runner_kib": 1343988
+          }
+        ],
+        "p6_cache": [
+          {
+            "clases": [
+              "inicial_b",
+              "inicial_m",
+              "inicial_r",
+              "inicial_b",
+              "inicial_m",
+              "inicial_r"
+            ],
+            "cpu_segundos": 0.040971,
+            "rss_max_proceso_kib": 35036,
+            "detalle": {
+              "ruta": "cache_hit",
+              "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+              "firma": "5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+              "arquitectura": {
+                "activacion": "tanh",
+                "neuronas": 16,
+                "pasos": 300,
+                "representacion": "posicional",
+                "tasa": 0.25
+              },
+              "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+              "ollama_invocado": false,
+              "sintesis_ejecutada": false,
+              "entrenado": false,
+              "segundos": {
+                "ollama": 0.0,
+                "sintesis": 0.0,
+                "entrenamiento": 0.0,
+                "inferencia": 9.8e-05,
+                "total": 0.002001
+              },
+              "perdida_inicial": 1.0858052167637364,
+              "perdida_final": 0.004515610584382,
+              "predicciones": [
+                {
+                  "entrada": [
+                    2,
+                    21,
+                    9
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9910223212734236,
+                    "inicial_m": 0.005503562221399429,
+                    "inicial_r": 0.0034741165051769833
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    5,
+                    1,
+                    9
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0017201845186227297,
+                    "inicial_m": 0.9938609360918785,
+                    "inicial_r": 0.004418879389498615
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    21,
+                    5,
+                    0
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.002424032862712804,
+                    "inicial_m": 0.003136938352506708,
+                    "inicial_r": 0.9944390287847805
+                  }
+                },
+                {
+                  "entrada": [
+                    2,
+                    5,
+                    15,
+                    0
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.993991932120865,
+                    "inicial_m": 0.002302196258759448,
+                    "inicial_r": 0.0037058716203755937
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    21,
+                    1,
+                    0
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0011750101602074762,
+                    "inicial_m": 0.9964498144141599,
+                    "inicial_r": 0.0023751754256325737
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    9,
+                    21
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.0026409511383173488,
+                    "inicial_m": 0.002116350105085815,
+                    "inicial_r": 0.995242698756597
+                  }
+                }
+              ]
+            },
+            "total_subproceso_segundos": 0.049214,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "inicial_b",
+              "inicial_m",
+              "inicial_r",
+              "inicial_b",
+              "inicial_m",
+              "inicial_r"
+            ],
+            "cpu_segundos": 0.039447,
+            "rss_max_proceso_kib": 35168,
+            "detalle": {
+              "ruta": "cache_hit",
+              "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+              "firma": "5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+              "arquitectura": {
+                "activacion": "tanh",
+                "neuronas": 16,
+                "pasos": 300,
+                "representacion": "posicional",
+                "tasa": 0.25
+              },
+              "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+              "ollama_invocado": false,
+              "sintesis_ejecutada": false,
+              "entrenado": false,
+              "segundos": {
+                "ollama": 0.0,
+                "sintesis": 0.0,
+                "entrenamiento": 0.0,
+                "inferencia": 9.5e-05,
+                "total": 0.00192
+              },
+              "perdida_inicial": 1.0858052167637364,
+              "perdida_final": 0.004515610584382,
+              "predicciones": [
+                {
+                  "entrada": [
+                    2,
+                    21,
+                    9
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9910223212734236,
+                    "inicial_m": 0.005503562221399429,
+                    "inicial_r": 0.0034741165051769833
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    5,
+                    1,
+                    9
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0017201845186227297,
+                    "inicial_m": 0.9938609360918785,
+                    "inicial_r": 0.004418879389498615
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    21,
+                    5,
+                    0
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.002424032862712804,
+                    "inicial_m": 0.003136938352506708,
+                    "inicial_r": 0.9944390287847805
+                  }
+                },
+                {
+                  "entrada": [
+                    2,
+                    5,
+                    15,
+                    0
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.993991932120865,
+                    "inicial_m": 0.002302196258759448,
+                    "inicial_r": 0.0037058716203755937
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    21,
+                    1,
+                    0
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0011750101602074762,
+                    "inicial_m": 0.9964498144141599,
+                    "inicial_r": 0.0023751754256325737
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    9,
+                    21
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.0026409511383173488,
+                    "inicial_m": 0.002116350105085815,
+                    "inicial_r": 0.995242698756597
+                  }
+                }
+              ]
+            },
+            "total_subproceso_segundos": 0.047511,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "inicial_b",
+              "inicial_m",
+              "inicial_r",
+              "inicial_b",
+              "inicial_m",
+              "inicial_r"
+            ],
+            "cpu_segundos": 0.039192,
+            "rss_max_proceso_kib": 35040,
+            "detalle": {
+              "ruta": "cache_hit",
+              "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+              "firma": "5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+              "arquitectura": {
+                "activacion": "tanh",
+                "neuronas": 16,
+                "pasos": 300,
+                "representacion": "posicional",
+                "tasa": 0.25
+              },
+              "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+              "ollama_invocado": false,
+              "sintesis_ejecutada": false,
+              "entrenado": false,
+              "segundos": {
+                "ollama": 0.0,
+                "sintesis": 0.0,
+                "entrenamiento": 0.0,
+                "inferencia": 9.4e-05,
+                "total": 0.001886
+              },
+              "perdida_inicial": 1.0858052167637364,
+              "perdida_final": 0.004515610584382,
+              "predicciones": [
+                {
+                  "entrada": [
+                    2,
+                    21,
+                    9
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9910223212734236,
+                    "inicial_m": 0.005503562221399429,
+                    "inicial_r": 0.0034741165051769833
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    5,
+                    1,
+                    9
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0017201845186227297,
+                    "inicial_m": 0.9938609360918785,
+                    "inicial_r": 0.004418879389498615
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    21,
+                    5,
+                    0
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.002424032862712804,
+                    "inicial_m": 0.003136938352506708,
+                    "inicial_r": 0.9944390287847805
+                  }
+                },
+                {
+                  "entrada": [
+                    2,
+                    5,
+                    15,
+                    0
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.993991932120865,
+                    "inicial_m": 0.002302196258759448,
+                    "inicial_r": 0.0037058716203755937
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    21,
+                    1,
+                    0
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0011750101602074762,
+                    "inicial_m": 0.9964498144141599,
+                    "inicial_r": 0.0023751754256325737
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    9,
+                    21
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.0026409511383173488,
+                    "inicial_m": 0.002116350105085815,
+                    "inicial_r": 0.995242698756597
+                  }
+                }
+              ]
+            },
+            "total_subproceso_segundos": 0.047152,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "inicial_b",
+              "inicial_m",
+              "inicial_r",
+              "inicial_b",
+              "inicial_m",
+              "inicial_r"
+            ],
+            "cpu_segundos": 0.039187,
+            "rss_max_proceso_kib": 35044,
+            "detalle": {
+              "ruta": "cache_hit",
+              "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+              "firma": "5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+              "arquitectura": {
+                "activacion": "tanh",
+                "neuronas": 16,
+                "pasos": 300,
+                "representacion": "posicional",
+                "tasa": 0.25
+              },
+              "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+              "ollama_invocado": false,
+              "sintesis_ejecutada": false,
+              "entrenado": false,
+              "segundos": {
+                "ollama": 0.0,
+                "sintesis": 0.0,
+                "entrenamiento": 0.0,
+                "inferencia": 9.9e-05,
+                "total": 0.001903
+              },
+              "perdida_inicial": 1.0858052167637364,
+              "perdida_final": 0.004515610584382,
+              "predicciones": [
+                {
+                  "entrada": [
+                    2,
+                    21,
+                    9
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9910223212734236,
+                    "inicial_m": 0.005503562221399429,
+                    "inicial_r": 0.0034741165051769833
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    5,
+                    1,
+                    9
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0017201845186227297,
+                    "inicial_m": 0.9938609360918785,
+                    "inicial_r": 0.004418879389498615
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    21,
+                    5,
+                    0
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.002424032862712804,
+                    "inicial_m": 0.003136938352506708,
+                    "inicial_r": 0.9944390287847805
+                  }
+                },
+                {
+                  "entrada": [
+                    2,
+                    5,
+                    15,
+                    0
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.993991932120865,
+                    "inicial_m": 0.002302196258759448,
+                    "inicial_r": 0.0037058716203755937
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    21,
+                    1,
+                    0
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0011750101602074762,
+                    "inicial_m": 0.9964498144141599,
+                    "inicial_r": 0.0023751754256325737
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    9,
+                    21
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.0026409511383173488,
+                    "inicial_m": 0.002116350105085815,
+                    "inicial_r": 0.995242698756597
+                  }
+                }
+              ]
+            },
+            "total_subproceso_segundos": 0.046945,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "inicial_b",
+              "inicial_m",
+              "inicial_r",
+              "inicial_b",
+              "inicial_m",
+              "inicial_r"
+            ],
+            "cpu_segundos": 0.039372,
+            "rss_max_proceso_kib": 35044,
+            "detalle": {
+              "ruta": "cache_hit",
+              "modelo": "Tune_qwen2.5-coder-1.5b:latest",
+              "firma": "5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+              "arquitectura": {
+                "activacion": "tanh",
+                "neuronas": 16,
+                "pasos": 300,
+                "representacion": "posicional",
+                "tasa": 0.25
+              },
+              "artefacto": "/home/edwin/evidencias/punto_06/resultados_finales/prueba_atjxll72/cache/5a7af53d92ee0896d1b2f3d44665b4442c68445b05726dad04b7fa92b350a606",
+              "ollama_invocado": false,
+              "sintesis_ejecutada": false,
+              "entrenado": false,
+              "segundos": {
+                "ollama": 0.0,
+                "sintesis": 0.0,
+                "entrenamiento": 0.0,
+                "inferencia": 9.1e-05,
+                "total": 0.001946
+              },
+              "perdida_inicial": 1.0858052167637364,
+              "perdida_final": 0.004515610584382,
+              "predicciones": [
+                {
+                  "entrada": [
+                    2,
+                    21,
+                    9
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9910223212734236,
+                    "inicial_m": 0.005503562221399429,
+                    "inicial_r": 0.0034741165051769833
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    5,
+                    1,
+                    9
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0017201845186227297,
+                    "inicial_m": 0.9938609360918785,
+                    "inicial_r": 0.004418879389498615
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    21,
+                    5,
+                    0
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.002424032862712804,
+                    "inicial_m": 0.003136938352506708,
+                    "inicial_r": 0.9944390287847805
+                  }
+                },
+                {
+                  "entrada": [
+                    2,
+                    5,
+                    15,
+                    0
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.993991932120865,
+                    "inicial_m": 0.002302196258759448,
+                    "inicial_r": 0.0037058716203755937
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    21,
+                    1,
+                    0
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0011750101602074762,
+                    "inicial_m": 0.9964498144141599,
+                    "inicial_r": 0.0023751754256325737
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    9,
+                    21
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.0026409511383173488,
+                    "inicial_m": 0.002116350105085815,
+                    "inicial_r": 0.995242698756597
+                  }
+                }
+              ]
+            },
+            "total_subproceso_segundos": 0.046904,
+            "rss_ollama_runner_kib": 0
+          }
+        ],
+        "p7_mcp": [
+          {
+            "clases": [
+              "inicial_b",
+              "inicial_m",
+              "inicial_r",
+              "inicial_b",
+              "inicial_m",
+              "inicial_r"
+            ],
+            "cpu_segundos": 0.070009,
+            "rss_max_proceso_kib": 34420,
+            "detalle": {
+              "estado": "inferido",
+              "pesos_cargados": "/home/edwin/evidencias/punto_08/resultados/.mediciones-1uld72ev/mcp/palabra/modelo/pesos.npz",
+              "predicciones": [
+                {
+                  "entrada": [
+                    2,
+                    21,
+                    9
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9966706844889703,
+                    "inicial_m": 0.0015101353085656788,
+                    "inicial_r": 0.0018191802024638763
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    5,
+                    1,
+                    9
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0014778608085176997,
+                    "inicial_m": 0.9958404213174105,
+                    "inicial_r": 0.002681717874071579
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    21,
+                    5,
+                    0
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.003045945282567797,
+                    "inicial_m": 0.0021630356353891382,
+                    "inicial_r": 0.994791019082043
+                  }
+                },
+                {
+                  "entrada": [
+                    2,
+                    5,
+                    15,
+                    0
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9957942171371214,
+                    "inicial_m": 0.0021847692571397067,
+                    "inicial_r": 0.002021013605738957
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    21,
+                    1,
+                    0
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0021437310783160063,
+                    "inicial_m": 0.9957528491883034,
+                    "inicial_r": 0.002103419733380637
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    9,
+                    21
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.0025016768223791066,
+                    "inicial_m": 0.0013634751623865218,
+                    "inicial_r": 0.9961348480152343
+                  }
+                }
+              ],
+              "caso": "palabra",
+              "segundos_herramienta": 0.042386
+            },
+            "total_subproceso_segundos": 0.072816,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "inicial_b",
+              "inicial_m",
+              "inicial_r",
+              "inicial_b",
+              "inicial_m",
+              "inicial_r"
+            ],
+            "cpu_segundos": 0.069603,
+            "rss_max_proceso_kib": 34420,
+            "detalle": {
+              "estado": "inferido",
+              "pesos_cargados": "/home/edwin/evidencias/punto_08/resultados/.mediciones-1uld72ev/mcp/palabra/modelo/pesos.npz",
+              "predicciones": [
+                {
+                  "entrada": [
+                    2,
+                    21,
+                    9
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9966706844889703,
+                    "inicial_m": 0.0015101353085656788,
+                    "inicial_r": 0.0018191802024638763
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    5,
+                    1,
+                    9
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0014778608085176997,
+                    "inicial_m": 0.9958404213174105,
+                    "inicial_r": 0.002681717874071579
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    21,
+                    5,
+                    0
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.003045945282567797,
+                    "inicial_m": 0.0021630356353891382,
+                    "inicial_r": 0.994791019082043
+                  }
+                },
+                {
+                  "entrada": [
+                    2,
+                    5,
+                    15,
+                    0
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9957942171371214,
+                    "inicial_m": 0.0021847692571397067,
+                    "inicial_r": 0.002021013605738957
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    21,
+                    1,
+                    0
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0021437310783160063,
+                    "inicial_m": 0.9957528491883034,
+                    "inicial_r": 0.002103419733380637
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    9,
+                    21
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.0025016768223791066,
+                    "inicial_m": 0.0013634751623865218,
+                    "inicial_r": 0.9961348480152343
+                  }
+                }
+              ],
+              "caso": "palabra",
+              "segundos_herramienta": 0.043188
+            },
+            "total_subproceso_segundos": 0.07246,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "inicial_b",
+              "inicial_m",
+              "inicial_r",
+              "inicial_b",
+              "inicial_m",
+              "inicial_r"
+            ],
+            "cpu_segundos": 0.069152,
+            "rss_max_proceso_kib": 34420,
+            "detalle": {
+              "estado": "inferido",
+              "pesos_cargados": "/home/edwin/evidencias/punto_08/resultados/.mediciones-1uld72ev/mcp/palabra/modelo/pesos.npz",
+              "predicciones": [
+                {
+                  "entrada": [
+                    2,
+                    21,
+                    9
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9966706844889703,
+                    "inicial_m": 0.0015101353085656788,
+                    "inicial_r": 0.0018191802024638763
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    5,
+                    1,
+                    9
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0014778608085176997,
+                    "inicial_m": 0.9958404213174105,
+                    "inicial_r": 0.002681717874071579
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    21,
+                    5,
+                    0
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.003045945282567797,
+                    "inicial_m": 0.0021630356353891382,
+                    "inicial_r": 0.994791019082043
+                  }
+                },
+                {
+                  "entrada": [
+                    2,
+                    5,
+                    15,
+                    0
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9957942171371214,
+                    "inicial_m": 0.0021847692571397067,
+                    "inicial_r": 0.002021013605738957
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    21,
+                    1,
+                    0
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0021437310783160063,
+                    "inicial_m": 0.9957528491883034,
+                    "inicial_r": 0.002103419733380637
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    9,
+                    21
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.0025016768223791066,
+                    "inicial_m": 0.0013634751623865218,
+                    "inicial_r": 0.9961348480152343
+                  }
+                }
+              ],
+              "caso": "palabra",
+              "segundos_herramienta": 0.042494
+            },
+            "total_subproceso_segundos": 0.071928,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "inicial_b",
+              "inicial_m",
+              "inicial_r",
+              "inicial_b",
+              "inicial_m",
+              "inicial_r"
+            ],
+            "cpu_segundos": 0.069413,
+            "rss_max_proceso_kib": 34420,
+            "detalle": {
+              "estado": "inferido",
+              "pesos_cargados": "/home/edwin/evidencias/punto_08/resultados/.mediciones-1uld72ev/mcp/palabra/modelo/pesos.npz",
+              "predicciones": [
+                {
+                  "entrada": [
+                    2,
+                    21,
+                    9
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9966706844889703,
+                    "inicial_m": 0.0015101353085656788,
+                    "inicial_r": 0.0018191802024638763
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    5,
+                    1,
+                    9
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0014778608085176997,
+                    "inicial_m": 0.9958404213174105,
+                    "inicial_r": 0.002681717874071579
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    21,
+                    5,
+                    0
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.003045945282567797,
+                    "inicial_m": 0.0021630356353891382,
+                    "inicial_r": 0.994791019082043
+                  }
+                },
+                {
+                  "entrada": [
+                    2,
+                    5,
+                    15,
+                    0
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9957942171371214,
+                    "inicial_m": 0.0021847692571397067,
+                    "inicial_r": 0.002021013605738957
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    21,
+                    1,
+                    0
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0021437310783160063,
+                    "inicial_m": 0.9957528491883034,
+                    "inicial_r": 0.002103419733380637
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    9,
+                    21
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.0025016768223791066,
+                    "inicial_m": 0.0013634751623865218,
+                    "inicial_r": 0.9961348480152343
+                  }
+                }
+              ],
+              "caso": "palabra",
+              "segundos_herramienta": 0.042876
+            },
+            "total_subproceso_segundos": 0.072219,
+            "rss_ollama_runner_kib": 0
+          },
+          {
+            "clases": [
+              "inicial_b",
+              "inicial_m",
+              "inicial_r",
+              "inicial_b",
+              "inicial_m",
+              "inicial_r"
+            ],
+            "cpu_segundos": 0.068552,
+            "rss_max_proceso_kib": 34420,
+            "detalle": {
+              "estado": "inferido",
+              "pesos_cargados": "/home/edwin/evidencias/punto_08/resultados/.mediciones-1uld72ev/mcp/palabra/modelo/pesos.npz",
+              "predicciones": [
+                {
+                  "entrada": [
+                    2,
+                    21,
+                    9
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9966706844889703,
+                    "inicial_m": 0.0015101353085656788,
+                    "inicial_r": 0.0018191802024638763
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    5,
+                    1,
+                    9
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0014778608085176997,
+                    "inicial_m": 0.9958404213174105,
+                    "inicial_r": 0.002681717874071579
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    21,
+                    5,
+                    0
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.003045945282567797,
+                    "inicial_m": 0.0021630356353891382,
+                    "inicial_r": 0.994791019082043
+                  }
+                },
+                {
+                  "entrada": [
+                    2,
+                    5,
+                    15,
+                    0
+                  ],
+                  "clase": "inicial_b",
+                  "probabilidades": {
+                    "inicial_b": 0.9957942171371214,
+                    "inicial_m": 0.0021847692571397067,
+                    "inicial_r": 0.002021013605738957
+                  }
+                },
+                {
+                  "entrada": [
+                    13,
+                    21,
+                    1,
+                    0
+                  ],
+                  "clase": "inicial_m",
+                  "probabilidades": {
+                    "inicial_b": 0.0021437310783160063,
+                    "inicial_m": 0.9957528491883034,
+                    "inicial_r": 0.002103419733380637
+                  }
+                },
+                {
+                  "entrada": [
+                    18,
+                    9,
+                    21
+                  ],
+                  "clase": "inicial_r",
+                  "probabilidades": {
+                    "inicial_b": 0.0025016768223791066,
+                    "inicial_m": 0.0013634751623865218,
+                    "inicial_r": 0.9961348480152343
+                  }
+                }
+              ],
+              "caso": "palabra",
+              "segundos_herramienta": 0.042123
+            },
+            "total_subproceso_segundos": 0.071406,
+            "rss_ollama_runner_kib": 0
+          }
+        ]
+      }
+    }
+  }
+}
